@@ -4,67 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
     <link rel="stylesheet" href="css/styles.css">
-    <title>Alex Navarro - Portafolio</title>
 </head>
 
 <body>
-    <nav>
-        <div class="nav-logo">
-            <span class="logo" id="llave-apertura">{</span>
-            <span class="logo" id="primera-letra">A</span>
-            <span class="logo" id="segunda-letra">N</span>
-            <span class="logo" id="llave-cierre">}</span>
-        </div>
-
-        <div class="nav-menu">
-            <ul>
-                <li class="active"><a href="index.html">Inicio</a></li>
-                <li class="not-active"><a href="proyectos.html">Proyectos</a></li>
-                <li class="not-active"><a href="sobre-mi.html">Sobre mí</a></li>
-                <li class="not-active"><a href="competencias.html">Competencias</a></li>
-                <li class="not-active"><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </div>
-
-        <div class="nav-actions">
-            <button type="button" class="cv">Descargar CV</button>
-            <div class="contact-buttons">
-                <a href="https://github.com/tu-usuario" target="_blank" aria-label="GitHub">
-                    <img src="imatges/github_logo.png" alt="GitHub">
-                </a>
-                <a href="https://linkedin.com/in/tu-usuario" target="_blank" aria-label="LinkedIn">
-                    <img src="imatges/logo_linkedin.png" alt="LinkedIn">
-                </a>
+    <main class="hero-screen" id="heroScreen">
+        <h1 class="title">Hola!</h1>
+        <div class="content-right">
+            <div class="description">
+                <p>Bienvenido a mi portafolio</p>
+                <p>He creado este portafolio para que se sienta cómo un videojuego. Todo el texto y la
+                    página a continuación intentan reflejar esa experiencia.</p>
+                <p>A continuación encontrarás distintas misiones y logros que irán mostrando mi progreso
+                    profesional y mi vida y otra información relacionada con lo que hago.</p>
             </div>
+            <button type="button" class="btn primary-button" id="enterSystemBtn" data-target="sistema.html">
+                Entrar al sistema
+            </button>
         </div>
-    </nav>
-    <main>
-        <section id="bienvenida">
-            <h1>Hola, soy Alex Navarro</h1>
-            <p>Desarrollador fullstack y estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)</p>
-        </section>
-        <section id="proyectos">
-            <h2>Proyectos Destacados</h2>
-            <div class="proyectos-grid">
-                <div class="proyecto" id="proyecto1">
-                    <img src="img/proyecto1.png" alt="Proyecto 1">
-                    <h3>Proyecto 1</h3>
-                    <p>Descripción breve del proyecto 1.</p>
-                </div>
-                <div class="proyecto" id="proyecto2">
-                    <img src="img/proyecto2.png" alt="Proyecto 2">
-                    <h3>Proyecto 2</h3>
-                    <p>Descripción breve del proyecto 2.</p>
-                </div>
-                <div class="proyecto" id="proyecto3">
-                    <img src="img/proyecto3.png" alt="Proyecto 3">
-                    <h3>Proyecto 3</h3>
-                    <p>Descripción breve del proyecto 3.</p>
-                </div>
-            </div>
-        </section>
     </main>
+
+    <script src="js/enter.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema - Portafolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="hud-body">
+    <header class="hud-topbar">
+        <div class="hud-stats">
+            <span><strong>LVL 01</strong></span>
+            <span>+ 1,250 XP</span>
+        </div>
+        <div class="hud-meta">
+            <span>SISTEMA ACTIVO</span>
+            <span id="localClock">--:--</span>
+        </div>
+    </header>
+
+    <div class="hud-grid">
+        <aside class="hud-panel hud-sidebar" aria-label="Perfil del jugador">
+            <div class="hud-portrait">[ AVATAR / MONOGRAMA ]</div>
+            <div class="hud-field">
+                <span class="hud-label">NOMBRE</span>
+                <p>Alex Navarro</p>
+            </div>
+            <div class="hud-field">
+                <span class="hud-label">ROL</span>
+                <p>Desarrollo DAM / Sistemas</p>
+            </div>
+            <div class="hud-field">
+                <span class="hud-label">ESTADO</span>
+                <p>En formación y proyectos</p>
+            </div>
+            <div class="hud-motto">
+                <span class="hud-label">LEMA</span>
+                <p>Construir, probar y iterar hasta que funcione.</p>
+            </div>
+        </aside>
+
+        <section class="hud-panel hud-stage" id="hudStage">
+            <p class="hud-kicker" id="stageKicker">RESUMEN DEL SISTEMA</p>
+            <h2 id="stageTitle">INICIO</h2>
+            <p id="stageSummary">
+                Selecciona una pestaña inferior para explorar registros, logros, creaciones o juegos.
+            </p>
+        </section>
+
+        <aside class="hud-panel hud-inspector" aria-label="Misión activa y ajustes">
+            <div class="hud-quest">
+                <span class="hud-label">MISIÓN ACTIVA</span>
+                <h3>PORTAFOLIO INTERACTIVO</h3>
+                <p>Completar la interfaz tipo videojuego y conectar las secciones principales.</p>
+            </div>
+            <div class="hud-toggles">
+                <button type="button" class="hud-toggle" id="toggleSound">SONIDO: OFF</button>
+                <button type="button" class="hud-toggle" id="toggleScanlines">EFECTO CRT: ON</button>
+            </div>
+        </aside>
+    </div>
+
+    <nav class="hud-dock" aria-label="Secciones del sistema">
+        <button type="button" class="hud-tab is-active" data-section="inicio">INICIO</button>
+        <button type="button" class="hud-tab" data-section="logs">LOGS</button>
+        <button type="button" class="hud-tab" data-section="logros">LOGROS</button>
+        <button type="button" class="hud-tab" data-section="creaciones">CREACIONES</button>
+        <button type="button" class="hud-tab" data-section="juegos">JUEGOS</button>
+    </nav>
+
+    <script src="js/sistema.js"></script>
+</body>
+
+</html>
