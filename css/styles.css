@@ -210,7 +210,6 @@ nav li.active a {
 
 /* Cursor "_" detrás de la página activa */
 nav li.active::after {
-	content: "_";             /* Texto que se inserta después del <li> */
 	color: #b5cea8;           /* Verde claro */
 }
 
