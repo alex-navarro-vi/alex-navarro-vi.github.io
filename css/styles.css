@@ -1,3 +1,5 @@
+/* ===== Reset y estilos base ===== */
+
 *,
 *::before,
 *::after {
@@ -11,87 +13,17 @@ html {
 
 /* Estilos generales de la página */
 body {
-	margin: 0;                                            /* Quita el margen por defecto del navegador */
-	font-family: Consolas, 'Courier New', monospace;      /* Fuente monoespaciada, estilo terminal */
-	line-height: 1.6;                                     /* Espacio entre líneas de texto */
-	color: #d4d4d4;                                       /* Color de texto gris claro */
+	margin: 0;                                                  /* Quita el margen por defecto del navegador */
+	font-family: Consolas, 'Courier New', monospace;            /* Fuente monoespaciada, estilo terminal */
+	line-height: 1.6;                                           /* Espacio entre líneas de texto */
+	color: #d4d4d4;                                             /* Color de texto gris claro */
 	background: linear-gradient(135deg, #1e2a3a, #2a2340 100%); /* Degradado diagonal de fondo */
-	min-height: 100vh;                                    /* Ocupa al menos toda la altura de la ventana */
+	min-height: 100vh;                                          /* Ocupa al menos toda la altura de la ventana */
 }
 
 /* Botones y campos de formulario heredan la fuente de la página */
 button, input, textarea, select {
 	font: inherit;
-}
-
-/* Barra de navegación */
-nav {
-	display: flex;                    /* Coloca logo, menú y botón en fila */
-	align-items: center;              /* Los alinea verticalmente en el centro */
-	justify-content: flex-start;      /* Los hijos empiezan por la izquierda */
-	width: 100%;                      /* Ocupa todo el ancho de la ventana */
-	padding: 0.9rem 1.2rem;           /* Espacio interior de la barra */
-	background: transparent;          /* Deja ver el degradado del body */
-	border-bottom: 1px solid rgb(255 255 255 / 10%); /* Línea sutil que separa la barra del contenido */
-	font-family: inherit;             /* Hereda la fuente del body */
-}
-
-/* Lista del menú */
-nav ul {
-	display: flex;            /* Coloca los <li> en fila */
-	align-items: center;      /* Centra verticalmente los <li> */
-	gap: 1.2rem;              /* Espacio entre elementos del menú */
-	list-style: none;         /* Quita los puntos de la lista */
-	margin: 0;                /* Quita el margen por defecto */
-	padding: 0;               /* Quita el padding por defecto */
-}
-
-/* Elementos del menú */
-nav li {
-	font-family: inherit;     /* Hereda la fuente de la barra */
-	color: #d4d4d4;           /* Color gris claro por defecto */
-	transition: color 0.3s;   /* Transición suave al cambiar de color */
-}
-
-/* Prompt "$" delante de cada opción del menú */
-nav li::before {
-	content: "$ ";              /* Texto que se inserta antes del contenido del <li> */
-	color: #4ec9b0;           /* Verde azulado para el símbolo */
-}
-
-/* Enlaces del menú */
-nav a {
-	font-family: inherit;         /* Hereda la fuente de la barra */
-	color: #d4d4d4;             /* Color gris claro por defecto */
-	transition: color 0.15s ease; /* Transición suave al cambiar de color */
-}
-
-/* Enlace del menú con el ratón encima */
-nav a:hover {
-	color: #9cdcfe;           /* Azul claro al pasar el ratón */
-	text-decoration: none;      /* Sin subrayado */
-}
-
-/* Botón de descargar CV */
-nav button {
-	background-color: #4ec9b0;  /* Fondo verde azulado */
-	color: #000;                /* Texto negro para buen contraste */
-	border: none;                 /* Quita el borde por defecto */
-	padding: 0.5rem 1rem;         /* Espacio interior del botón */
-	font-weight: bold;            /* Texto en negrita */
-	cursor: pointer;              /* Muestra la manita al pasar el ratón */
-    border-radius: 4px;           /* Esquinas ligeramente redondeadas */   
-}
-
-/* Contenedor principal */
-main {
-	width: min(100% - 2rem, 1100px); /* Ancho máximo de 1100px con 1rem de margen a cada lado */
-	margin: 2rem auto;               /* Separación vertical y centrado horizontal */
-}
-
-/* Cada sección del contenido */
-section {
-	margin-block: 2rem;       /* Separación arriba y abajo entre secciones */
 }
 
 /* Títulos con interlineado más compacto */
@@ -111,18 +43,27 @@ a:hover {
 	text-decoration: none;    /* Sin subrayado */
 }
 
-/* Elementos de lista dentro de secciones */
-section ul li {
-	display: flex;            /* Permite alinear el contenido del <li> */
-	align-items: center;      /* Centra verticalmente su contenido */
-	font-family: Consolas, 'Courier New', monospace; /* Fuente de terminal */
-	color: #d4d4d4;           /* Gris claro */
-	font-size: 1.2rem;        /* Tamaño de texto de la lista */
-	margin-bottom: 0.5rem;    /* Separación entre elementos */
-	list-style: none;         /* Quita los puntos */
+
+/* ===== 1. Barra de navegación (nav) ===== */
+
+nav {
+	display: flex;                                   /* Coloca logo, menú y acciones en fila */
+	align-items: center;                             /* Los alinea verticalmente en el centro */
+	justify-content: space-between;                  /* Logo a la izquierda, menú al centro, acciones a la derecha */
+	width: 100%;                                     /* Ocupa todo el ancho de la ventana */
+	padding: 1rem 2rem;                              /* Espacio interior de la barra */
+	background: transparent;                         /* Deja ver el degradado del body */
+	border-bottom: 1px solid rgb(255 255 255 / 10%); /* Línea sutil que separa la barra del contenido */
+	font-family: inherit;                            /* Hereda la fuente del body */
+	gap: 2rem;                                       /* Espacio mínimo entre bloques del nav */
 }
 
-/* ===== Ids ===== */
+/* Estilo común de las letras del logo {AN} */
+.logo {
+	font-size: 1.8rem;        /* Tamaño mayor que el menú */
+	font-weight: bold;        /* Negrita */
+	line-height: 1;           /* Evita espacio vertical extra en la barra */
+}
 
 /* Llaves del logo { } */
 nav span#llave-apertura,
@@ -143,64 +84,48 @@ nav span#segunda-letra {
 	font-weight: bold;        /* Negrita */
 }
 
-/* Sección de bienvenida */
-#bienvenida {
-	font-family: Consolas, 'Courier New', monospace; /* Fuente de terminal */
-	color: #ffffff;           /* Blanco */
-	font-size: 1.5rem;        /* Texto grande */
-	margin-bottom: 1rem;      /* Separación inferior */
-}
-
-/* Lista de proyectos en fila */
-section#proyectos ul {
-	display: flex;            /* Coloca los proyectos en fila */
-	flex-wrap: wrap;          /* Pasan a la línea siguiente si no caben */
-	gap: 1rem;                /* Espacio entre tarjetas */
-	list-style: none;         /* Quita los puntos */
-	padding: 0;               /* Quita el padding por defecto */
-	margin: 0;                /* Quita el margen por defecto */
-}
-
-/* Cada proyecto de la lista */
-section#proyectos ul li {
-	margin: 0;                /* Quita el margen heredado de section ul li */
-	font-family: Consolas, 'Courier New', monospace; /* Fuente de terminal */
-	font-size: 1.5rem;        /* Texto más grande que en el resto de listas */
-}
-
-/* Enlace de cada proyecto, convertido en tarjeta */
-section#proyectos a {
-	display: flex;            /* Ocupa todo el espacio del <li> */
-	padding: 0.8rem 1.2rem;   /* Espacio interior de la tarjeta */
-	border: 1px solid #3c4a63; /* Borde gris azulado */
-	border-radius: 6px;       /* Esquinas redondeadas */
-	background-color: rgb(0 0 0 / 25%); /* Fondo oscuro semitransparente */
-	color: #9cdcfe;           /* Azul claro */
-	transition: border-color 0.2s ease, color 0.2s ease; /* Transición suave de borde y color */
-}
-
-/* Tarjeta de proyecto con el ratón encima */
-section#proyectos a:hover {
-	border-color: #4ec9b0;    /* Borde verde azulado */
-	color: #4ec9b0;           /* Texto verde azulado */
-}
-
-/* ===== Clases ===== */
-
-/* Contenedor del menú y el botón: ocupa el espacio central de la barra */
+/* Contenedor central del menú */
 .nav-menu {
-	display: flex;            /* Menú y botón en fila */
-	flex: 1;                  /* Ocupa el espacio libre entre el logo y el final */
-	justify-content: center;  /* Centra el conjunto en ese espacio */
-	align-items: center;      /* Alinea verticalmente menú y botón */
-	gap: 1.2rem;              /* Separación entre el último enlace y el botón */
+	display: flex;            /* Coloca la lista en fila */
+	flex: 1;                  /* Ocupa el espacio libre entre el logo y las acciones */
+	justify-content: center;  /* Centra el menú en ese espacio */
+	align-items: center;      /* Alinea verticalmente los enlaces */
 }
 
-/* Estilo común de las letras del logo */
-.logo {
-	font-size: 1.8rem;        /* Tamaño mayor que el menú */
-	font-weight: bold;        /* Negrita */
-	line-height: 1;           /* Evita espacio vertical extra en la barra */
+/* Lista del menú */
+nav ul {
+	display: flex;            /* Coloca los <li> en fila */
+	align-items: center;      /* Centra verticalmente los <li> */
+	gap: 1.8rem;              /* Espacio entre elementos del menú */
+	list-style: none;         /* Quita los puntos de la lista */
+	margin: 0;                /* Quita el margen por defecto */
+	padding: 0;               /* Quita el padding por defecto */
+}
+
+/* Elementos del menú */
+nav li {
+	font-family: inherit;     /* Hereda la fuente de la barra */
+	color: #d4d4d4;           /* Color gris claro por defecto */
+	transition: color 0.3s;   /* Transición suave al cambiar de color */
+}
+
+/* Prompt "$" delante de cada opción del menú */
+nav li::before {
+	content: "$ ";            /* Texto que se inserta antes del contenido del <li> */
+	color: #4ec9b0;           /* Verde azulado para el símbolo */
+}
+
+/* Enlaces del menú */
+nav a {
+	font-family: inherit;         /* Hereda la fuente de la barra */
+	color: #d4d4d4;               /* Color gris claro por defecto */
+	transition: color 0.15s ease; /* Transición suave al cambiar de color */
+}
+
+/* Enlace del menú con el ratón encima */
+nav a:hover {
+	color: #9cdcfe;           /* Azul claro al pasar el ratón */
+	text-decoration: none;    /* Sin subrayado */
 }
 
 /* Enlace de la página activa */
@@ -210,15 +135,163 @@ nav li.active a {
 
 /* Cursor "_" detrás de la página activa */
 nav li.active::after {
+	content: "_";             /* Añade el guion bajo estilo terminal */
 	color: #b5cea8;           /* Verde claro */
 }
 
-/* ===== Media queries (al final) ===== */
+/* Bloque derecho: Botón CV + Iconos sociales */
+.nav-actions {
+	display: flex;            /* Coloca el botón CV y los iconos en fila */
+	align-items: center;      /* Los alinea verticalmente */
+	gap: 1.2rem;              /* Separación entre el botón CV y los iconos */
+}
 
-/* Pantallas de 600px o menos */
+/* Botón de descargar CV */
+nav button.cv {
+	background-color: #4ec9b0;     /* Fondo verde azulado */
+	color: #000;                   /* Texto negro para buen contraste */
+	border: none;                  /* Quita el borde por defecto */
+	padding: 0.5rem 1rem;          /* Espacio interior del botón */
+	font-weight: bold;             /* Texto en negrita */
+	cursor: pointer;               /* Muestra la manita al pasar el ratón */
+	border-radius: 4px;            /* Esquinas ligeramente redondeadas */
+	transition: opacity 0.2s ease; /* Transición suave al pasar el ratón */
+}
+
+/* Botón CV con el ratón encima */
+nav button.cv:hover {
+	opacity: 0.9;             /* Ligero cambio de opacidad al pasar el ratón */
+}
+
+/* Contenedor de los botones/enlaces de GitHub y LinkedIn */
+.contact-buttons {
+	display: flex;            /* Coloca los iconos en fila */
+	align-items: center;      /* Centra verticalmente los iconos */
+	gap: 0.8rem;              /* Espacio entre GitHub y LinkedIn */
+}
+
+/* Estilo de cada botón/enlace social */
+.contact-buttons a,
+.contact-buttons button {
+	display: flex;                                               /* Centra el icono dentro de la caja */
+	align-items: center;                                         /* Alineación vertical */
+	justify-content: center;                                     /* Alineación horizontal */
+	padding: 0.45rem;                                            /* Espacio interior cuadrado */
+	border: 1px solid #303A4E;                                   /* Borde gris azulado */
+	border-radius: 6px;                                          /* Esquinas redondeadas */
+	background-color: #222938;                                   /* Fondo oscuro a juego con las tarjetas */
+	cursor: pointer;                                             /* Muestra la manita */
+	transition: border-color 0.2s ease, background-color 0.2s ease; /* Transición suave */
+}
+
+/* Iconos sociales con el ratón encima */
+.contact-buttons a:hover,
+.contact-buttons button:hover {
+	border-color: #4ec9b0;    /* Borde verde azulado al pasar el ratón */
+	background-color: #283142; /* Fondo ligeramente más claro */
+}
+
+/* Tamaño controlado de los iconos de GitHub y LinkedIn */
+.contact-buttons img {
+	width: 20px;              /* Ancho fijo pequeño para que no rompa el nav */
+	height: 20px;             /* Alto fijo pequeño */
+	object-fit: contain;      /* Mantiene la proporción del logo sin recortarlo */
+	display: block;           /* Elimina espacios fantasma debajo de la imagen */
+}
+
+
+/* ===== 2. Contenedor principal (main) ===== */
+
+main {
+	width: min(100% - 2rem, 1100px); /* Ancho máximo de 1100px con 1rem de margen a cada lado */
+	margin: 2rem auto;               /* Separación vertical y centrado horizontal */
+}
+
+/* Cada sección del contenido */
+section {
+	margin-block: 2rem;       /* Separación arriba y abajo entre secciones */
+}
+
+/* Elementos de lista dentro de secciones generales */
+section ul li {
+	display: flex;                                   /* Permite alinear el contenido del <li> */
+	align-items: center;                             /* Centra verticalmente su contenido */
+	font-family: Consolas, 'Courier New', monospace; /* Fuente de terminal */
+	color: #d4d4d4;                                  /* Gris claro */
+	font-size: 1.2rem;                               /* Tamaño de texto de la lista */
+	margin-bottom: 0.5rem;                           /* Separación entre elementos */
+	list-style: none;                                /* Quita los puntos */
+}
+
+
+/* ===== 3. Sección de bienvenida (#bienvenida) ===== */
+
+#bienvenida {
+	font-family: Consolas, 'Courier New', monospace; /* Fuente de terminal */
+	color: #ffffff;                                  /* Blanco */
+	font-size: 1.5rem;                               /* Texto grande */
+	margin-bottom: 1rem;                             /* Separación inferior */
+}
+
+
+/* ===== 4. Sección de proyectos (#proyectos) ===== */
+
+/* Cuadrícula de 3 columnas para las tarjetas */
+.proyectos-grid {
+	display: grid;                         /* Activa CSS Grid */
+	grid-template-columns: repeat(3, 1fr); /* Crea 3 columnas iguales */
+	gap: 1.2rem;                           /* Espacio entre tarjetas */
+}
+
+/* Tarjeta individual de proyecto */
+.proyecto {
+	display: flex;                                               /* Organiza el contenido en columna */
+	flex-direction: column;                                      /* Elementos uno debajo de otro */
+	align-items: flex-start;                                     /* Alinea el texto a la izquierda */
+	justify-content: space-between;                              /* Reparte el espacio vertical */
+	background-color: #222938;                                   /* Fondo gris azulado oscuro */
+	border: 1px solid #303A4E;                                   /* Borde gris azulado */
+	border-radius: 6px;                                          /* Esquinas redondeadas */
+	padding: 0.8rem 1.2rem;                                      /* Espacio interior de la tarjeta */
+	transition: background-color 0.2s ease, border-color 0.2s ease; /* Transición suave de fondo y borde */
+}
+
+/* Tarjeta de proyecto con el ratón encima */
+.proyecto:hover {
+	background-color: #283142; /* Fondo más claro al pasar el ratón */
+	border-color: #10B981;     /* Borde verde esmeralda al pasar el ratón */
+}
+
+/* Imagen dentro de cada tarjeta de proyecto */
+.proyecto img {
+	width: 100%;              /* Se adapta al ancho de la tarjeta sin desbordar */
+	aspect-ratio: 16 / 9;     /* Mantiene la misma proporción en todas las tarjetas */
+	object-fit: cover;        /* Recorta sin deformar si la imagen tiene otra proporción */
+	border-radius: 4px;       /* Esquinas ligeramente redondeadas */
+	margin-bottom: 0.8rem;    /* Separación con el título del proyecto */
+	display: block;           /* Elimina el margen inferior por defecto de las imágenes */
+}
+
+
+/* ===== 5. Media queries (de mayor a menor ancho) ===== */
+
+/* Tablets y pantallas medianas (768px o menos) */
+@media (max-width: 768px) {
+	.proyectos-grid {
+		grid-template-columns: 1fr; /* Pasa las tarjetas de 3 columnas a 1 columna */
+	}
+}
+
+/* Móviles (600px o menos) */
 @media (max-width: 600px) {
+	nav {
+		flex-wrap: wrap;      /* Permite que los bloques del nav bajen de línea si no caben */
+		padding: 0.8rem 1rem; /* Reduce ligeramente el margen lateral en móvil */
+		gap: 1rem;            /* Reduce la separación entre bloques */
+	}
+
 	nav ul {
-		flex-wrap: wrap;      /* Permite que el menú pase a varias líneas */
+		flex-wrap: wrap;      /* Permite que los enlaces pasen a varias líneas */
 		gap: 0.6rem 1rem;     /* Espacio vertical 0.6rem y horizontal 1rem entre elementos */
 	}
 }

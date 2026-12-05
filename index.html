@@ -10,34 +10,59 @@
 
 <body>
     <nav>
-        <span class="logo" id="llave-apertura">{</span>
-        <span class="logo" id="primera-letra">A</span>
-        <span class="logo" id="segunda-letra">N</span>
-        <span class="logo" id="llave-cierre">}</span>
+        <div class="nav-logo">
+            <span class="logo" id="llave-apertura">{</span>
+            <span class="logo" id="primera-letra">A</span>
+            <span class="logo" id="segunda-letra">N</span>
+            <span class="logo" id="llave-cierre">}</span>
+        </div>
 
         <div class="nav-menu">
             <ul>
                 <li class="active"><a href="index.html">Inicio</a></li>
-                <li><a href="proyectos.html">Proyectos</a></li>
-                <li><a href="sobre-mi.html">Sobre mí</a></li>
-                <li><a href="competencias.html">Competencias</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
+                <li class="not-active"><a href="proyectos.html">Proyectos</a></li>
+                <li class="not-active"><a href="sobre-mi.html">Sobre mí</a></li>
+                <li class="not-active"><a href="competencias.html">Competencias</a></li>
+                <li class="not-active"><a href="contacto.html">Contacto</a></li>
             </ul>
+        </div>
+
+        <div class="nav-actions">
             <button type="button" class="cv">Descargar CV</button>
+            <div class="contact-buttons">
+                <a href="https://github.com/tu-usuario" target="_blank" aria-label="GitHub">
+                    <img src="imatges/github_logo.png" alt="GitHub">
+                </a>
+                <a href="https://linkedin.com/in/tu-usuario" target="_blank" aria-label="LinkedIn">
+                    <img src="imatges/logo_linkedin.png" alt="LinkedIn">
+                </a>
+            </div>
         </div>
     </nav>
     <main>
         <section id="bienvenida">
             <h1>Hola, soy Alex Navarro</h1>
-            <p>Bienvenido a mi portafolio</p>
+            <p>Desarrollador fullstack y estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)</p>
         </section>
         <section id="proyectos">
             <h2>Proyectos Destacados</h2>
-            <ul>
-                <li><a href="proyecto1.html">Proyecto 1</a></li>
-                <li><a href="proyecto2.html">Proyecto 2</a></li>
-                <li><a href="proyecto3.html">Proyecto 3</a></li>
-            </ul>
+            <div class="proyectos-grid">
+                <div class="proyecto" id="proyecto1">
+                    <img src="img/proyecto1.png" alt="Proyecto 1">
+                    <h3>Proyecto 1</h3>
+                    <p>Descripción breve del proyecto 1.</p>
+                </div>
+                <div class="proyecto" id="proyecto2">
+                    <img src="img/proyecto2.png" alt="Proyecto 2">
+                    <h3>Proyecto 2</h3>
+                    <p>Descripción breve del proyecto 2.</p>
+                </div>
+                <div class="proyecto" id="proyecto3">
+                    <img src="img/proyecto3.png" alt="Proyecto 3">
+                    <h3>Proyecto 3</h3>
+                    <p>Descripción breve del proyecto 3.</p>
+                </div>
+            </div>
         </section>
     </main>
 </body>
