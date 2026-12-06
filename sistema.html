@@ -17,16 +17,16 @@
                 <p>Alex Navarro</p>
             </div>
             <div class="hud-field">
-                <span class="hud-label">ROL</span>
-                <p>Desarrollo DAM / Sistemas</p>
+                <span class="hud-label">OCUPACIÓN</span>
+                <p>Estudiante DAM / Desarrollador Fullstack</p>
             </div>
             <div class="hud-field">
                 <span class="hud-label">ESTADO</span>
-                <p>En formación y proyectos</p>
+                <p>Disponible para trabajar</p>
             </div>
             <div class="hud-motto">
-                <span class="hud-label">LEMA</span>
-                <p>Construir, probar e iterar hasta que funcione.</p>
+                <span class="hud-label">SOCIAL</span>
+                <a href="contacto.html" class="hud-tab" data-section="contacto">CONTACTAR</a> <!-- Mover botón abajo del span -->
             </div>
         </aside>
 
@@ -69,45 +69,55 @@
         </header>
 
         <main class="hud-main">
-            <section class="hud-stage hud-intro" id="hudStage">
-                <p class="hud-kicker" id="stageKicker">PRESENTACIÓN DEL SISTEMA</p>
-                <h1 id="stageTitle">ALEX NAVARRO - INICIO</h1>
-                <p id="stageSummary">
-                    Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM), enfocado en crear y desarrollar sistemas de automatización, así cómo desarrollo y deplpoyment de IA.
-                </p>
-                <p class="hud-scroll-hint">↓ DESPLÁZATE PARA VER MÁS</p>
-            </section>
-            <section class="hud-stage" id="proyectos">
-                <p class="hud-kicker">MÓDULOS DESTACADOS</p>
-                <h2>CREACIONES Y PROYECTOS</h2>
-                <div class="hud-cards">
-                    <article class="hud-card">
-                        <h3>On The Go</h3>
-                        <p>Aplicación web de estudio con Python/Flask y Docker para sincronizar apuntes, tests y flashcards</p>
-                            <span class="hud-tag">Python · Flask · Docker</span>
-                    </article>
-                    <article class="hud-card">
-                        <h3>Bot de Recordatorios Moodle</h3>
-                        <p>Automatización en Python con GitHub Actions que lee calendarios `.ics` y avisa por Discord antes de la fecha de entrega.</p>
-                        <span class="hud-tag">Python · GitHub Actions · Discord</span>
-                    </article>
-                </div>
-            </section>
+            <div class="hud-hero-grid">
+                <section class="hud-stage hud-hero-left" id="hudStage">
+                    <p class="hud-kicker" id="stageKicker">PRESENTACIÓN DEL SISTEMA</p>
+                    <h1 id="stageTitle">ALEX NAVARRO</h1>
+                    <p id="stageSummary">
+                        Desarrollador de aplicaciones en formación. Actualmente curso el Grado Superior de Desarrollo de
+                        Aplicaciones Multiplataforma (DAM), donde desarrollo mis conocimientos sobre programación, diseño
+                        de aplicaciones y tecnologías digitales. Me interesa explorar nuevas tecnologías, desarrollar
+                        soluciones útiles y transformar ideas en proyectos funcionales.
+                    </p>
+                    <div class="hud-intro-actions">
+                        <a href="creaciones.html" class="hud-btn">[ EXPLORAR CREACIONES ]</a>
+                        <a href="sobre-mi.html" class="hud-btn hud-btn-secondary">[ CONOCER MI PERFIL ]</a>
+                    </div>
+                </section>
 
-            <section class="hud-stage" id="stack">
-                <p class="hud-kicker">ESPECIFICACIONES</p>
-                <h2>STACK Y ENTORNO</h2>
-                <div class="hud-card">
-                    <article class="hud-card">
-                        <h3>Desarrollo</h3>
-                        <p>Java, Python, JavaScript, HTML5, CSS3, XML/XSD, C, C#, C++, Lua y bases de datos.</p>
-                    </article>
-                    <article class="hud-card">
-                        <h3>Sistemas y Tooling</h3>
-                        <p>Linux (Ubuntu, Fedora, CachyOS, Debian, Kali, ParrotOS), Windows Git y Docker</p>
-                    </article>
+                <div class="hud-hero-right">
+                    <section class="hud-panel" aria-label="Terminal de actividad">
+                        <p class="hud-kicker">TERMINAL DE ACTIVIDAD</p>
+                        <div class="hud-terminal-lines">
+                            <p>&gt; Inicializando perfil...</p>
+                            <p>&gt; Cargando proyectos...</p>
+                            <p>&gt; Estado: <span class="hud-accent">En desarrollo</span></p>
+                        </div>
+                    </section>
+
+                    <section class="hud-panel" aria-label="Misiones actuales">
+                        <p class="hud-kicker">MISIONES ACTUALES</p>
+                        <ul class="hud-quest-list">
+                            <li><strong>01</strong> Completar el Grado Superior DAM</li>
+                            <li><strong>02</strong> Desarrollar nuevos proyectos prácticos</li>
+                            <li><strong>03</strong> Ampliar conocimientos tecnológicos</li>
+                        </ul>
+                    </section>
+
+                    <section class="hud-panel hud-featured" aria-label="Proyecto destacado">
+                        <div class="hud-featured-head">
+                            <p class="hud-kicker">PROYECTO DESTACADO</p>
+                            <span class="hud-badge">ACTIVO</span>
+                        </div>
+                        <h2>On The Go</h2>
+                        <p>
+                            Aplicación web de estudio con Python/Flask y Docker para centralizar apuntes, tests y
+                            flashcards.
+                        </p>
+                        <a href="creaciones.html#on-the-go" class="hud-card-btn">[ VER EN CREACIONES ]</a>
+                    </section>
                 </div>
-            </section>
+            </div>
         </main>
 
         <footer class="hud-footer">

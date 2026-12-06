@@ -1,3 +1,7 @@
+/* ==========================================================================
+   RESET Y BASE GLOBAL
+   ========================================================================== */
+
 *,
 *::before,
 *::after {
@@ -7,6 +11,7 @@
 }
 
 body {
+	/* Resplandor cálido suave arriba a la derecha sobre fondo oscuro profundo */
 	background:
 		radial-gradient(circle at 85% 10%, rgba(247, 230, 110, 0.09), transparent 48%),
 		#070709;
@@ -16,10 +21,12 @@ body {
 	transition: opacity 0.35s ease;
 }
 
+/* Transición de salida al cambiar de página */
 body.is-leaving {
 	opacity: 0;
 }
 
+/* Capa de scanlines CRT fija sobre toda la pantalla sin bloquear clics */
 body::after {
 	content: "";
 	position: fixed;
@@ -34,11 +41,14 @@ body::after {
 	);
 }
 
+/* Permite desactivar el efecto CRT si se añade la clase .no-crt al body */
 body.no-crt::after {
 	display: none;
 }
 
-/* ESTILOS DE INDEX.HTML */
+/* ==========================================================================
+   INDEX.HTML (PORTADA INICIAL)
+   ========================================================================== */
 
 .primary-button:focus-visible {
 	outline: 0.125rem solid #f7e66e;
@@ -98,9 +108,9 @@ body.no-crt::after {
 	transform: translateY(-0.08rem);
 }
 
-/* FIN ESTILOS INDEX.HTML */
-
-/* ESTILOS DE SISTEMA.HTML */
+/* ==========================================================================
+   LAYOUT PRINCIPAL DEL HUD (COMPARTIDO ENTRE PÁGINAS)
+   ========================================================================== */
 
 .hud-container {
 	display: grid;
@@ -115,6 +125,7 @@ body.no-crt::after {
 	padding: 1rem;
 }
 
+/* Barra lateral izquierda (perfil del jugador) */
 .hud-sidebar {
 	grid-area: aside;
 	display: flex;
@@ -127,7 +138,8 @@ body.no-crt::after {
 	min-height: 0;
 }
 
-.hud-field {
+.hud-field,
+.hud-motto {
 	display: flex;
 	flex-direction: column;
 	justify-content: space-between;
@@ -137,20 +149,17 @@ body.no-crt::after {
 	border-radius: 0.25rem;
 }
 
+.hud-motto {
+	margin-top: auto;
+}
+
 .hud-label {
 	letter-spacing: 0.08rem;
 	color: #cbd5e1;
 	font-size: 0.8rem;
 }
 
-.hud-motto {
-	margin-top: auto;
-	padding: 0.75rem;
-	background-color: rgba(12, 14, 19, 0.85);
-	border: 0.08rem solid rgba(247, 230, 110, 0.18);
-	border-radius: 0.25rem;
-}
-
+/* Cabecera y barra de navegación superior */
 .hud-header {
 	grid-area: header;
 	display: flex;
@@ -186,6 +195,25 @@ body.no-crt::after {
 	gap: 0.5rem;
 }
 
+.hud-tab {
+	text-decoration: none;
+	color: #cbd5e1;
+	padding: 0.45rem 0.85rem;
+	border: 0.08rem solid transparent;
+	border-radius: 0.35rem;
+	transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.hud-tab:hover {
+	color: #f7e66e;
+	border-color: rgba(247, 230, 110, 0.28);
+	background-color: rgba(247, 230, 110, 0.06);
+}
+
+.hud-tab.is-active {
+	color: #f7e66e;
+}
+
 .hud-action {
 	display: inline-flex;
 	align-items: center;
@@ -207,25 +235,7 @@ body.no-crt::after {
 	transform: translateY(-0.08rem);
 }
 
-.hud-tab {
-	text-decoration: none;
-	color: #cbd5e1;
-	padding: 0.45rem 0.85rem;
-	border: 0.08rem solid transparent;
-	border-radius: 0.35rem;
-	transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-}
-
-.hud-tab:hover {
-	color: #f7e66e;
-	border-color: rgba(247, 230, 110, 0.28);
-	background-color: rgba(247, 230, 110, 0.06);
-}
-
-.hud-tab.is-active {
-	color: #f7e66e;
-}
-
+/* Área principal con scroll interno */
 .hud-main {
 	grid-area: main;
 	min-height: 0;
@@ -242,25 +252,167 @@ body.no-crt::after {
 	scrollbar-color: rgba(247, 230, 110, 0.45) rgba(12, 14, 19, 0.6);
 }
 
-.hud-stage {
+/* Pie de página inferior */
+.hud-footer {
+	grid-area: footer;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-top: 0.08rem solid rgba(247, 230, 110, 0.24);
+	padding: 0.75rem 1rem;
+	gap: 1rem;
+	background-color: rgba(18, 20, 26, 0.9);
+	border-radius: 0.5rem;
+}
+
+/* ==========================================================================
+   HERO PAGE EN DOS COLUMNAS Y PANELES DE SISTEMA / RPG
+   ========================================================================== */
+
+.hud-hero-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+	gap: 1.25rem;
+	align-items: stretch;
+}
+
+.hud-hero-left {
+	justify-content: center;
+	gap: 1rem;
+	padding: 1.5rem;
+}
+
+.hud-hero-right {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.hud-stage,
+.hud-panel {
 	display: flex;
 	flex-direction: column;
 	gap: 0.75rem;
-	padding: 1.25rem;
-	background-color: rgba(12, 14, 19, 0.75);
-	border: 0.08rem solid rgba(247, 230, 110, 0.16);
+	padding: 1.15rem;
+	background-color: rgba(12, 14, 19, 0.78);
+	border: 0.08rem solid rgba(247, 230, 110, 0.18);
 	border-radius: 0.35rem;
-}
-
-.hud-intro {
-	min-height: calc(100% - 1rem);
-	justify-content: center;
 }
 
 .hud-kicker {
 	font-size: 0.78rem;
 	letter-spacing: 0.08rem;
 	color: #f7e66e;
+}
+
+.hud-accent {
+	color: #f7e66e;
+}
+
+/* Terminal de actividad */
+.hud-terminal-lines {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	font-size: 0.88rem;
+	color: #e2e8f0;
+}
+
+/* Lista de misiones actuales */
+.hud-quest-list {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 0.45rem;
+	font-size: 0.88rem;
+	color: #e2e8f0;
+}
+
+.hud-quest-list strong {
+	color: #f7e66e;
+	margin-right: 0.35rem;
+}
+
+/* Proyecto destacado */
+.hud-featured-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.hud-badge {
+	font-size: 0.7rem;
+	letter-spacing: 0.08rem;
+	color: #f7e66e;
+	padding: 0.15rem 0.45rem;
+	border: 0.08rem solid rgba(247, 230, 110, 0.35);
+	border-radius: 0.25rem;
+}
+
+/* ==========================================================================
+   SECCIONES, BOTONES Y TARJETAS REUTILIZABLES
+   ========================================================================== */
+
+.hud-intro {
+	min-height: calc(100% - 1rem);
+	justify-content: center;
+}
+
+.hud-intro-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 0.75rem;
+}
+
+.hud-btn {
+	display: inline-flex;
+	align-items: center;
+	text-decoration: none;
+	font-size: 0.85rem;
+	letter-spacing: 0.05rem;
+	color: #f7e66e;
+	padding: 0.55rem 1rem;
+	border: 0.08rem solid rgba(247, 230, 110, 0.55);
+	border-radius: 0.35rem;
+	background-color: rgba(247, 230, 110, 0.1);
+	transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.hud-btn:hover {
+	background-color: rgba(247, 230, 110, 0.18);
+	border-color: #f7e66e;
+	transform: translateY(-0.08rem);
+}
+
+.hud-btn-secondary {
+	color: #f1f5f9;
+	border-color: rgba(247, 230, 110, 0.24);
+	background-color: rgba(18, 20, 26, 0.85);
+}
+
+.hud-btn-secondary:hover {
+	color: #f7e66e;
+}
+
+.hud-section-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.hud-link {
+	text-decoration: none;
+	font-size: 0.82rem;
+	letter-spacing: 0.06rem;
+	color: #f7e66e;
+}
+
+.hud-link:hover {
+	text-decoration: underline;
 }
 
 .hud-scroll-hint {
@@ -287,27 +439,48 @@ body.no-crt::after {
 	border-radius: 0.35rem;
 }
 
+.hud-card-status {
+	font-size: 0.72rem;
+	letter-spacing: 0.08rem;
+	color: #cbd5e1;
+}
+
+.hud-card-footer {
+	margin-top: auto;
+	padding-top: 0.75rem;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	border-top: 0.08rem solid rgba(247, 230, 110, 0.12);
+}
+
+.hud-card-btn {
+	text-decoration: none;
+	font-size: 0.78rem;
+	color: #f7e66e;
+	padding: 0.3rem 0.6rem;
+	border: 0.08rem solid rgba(247, 230, 110, 0.35);
+	border-radius: 0.25rem;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hud-card-btn:hover {
+	background-color: rgba(247, 230, 110, 0.14);
+	border-color: #f7e66e;
+}
+
 .hud-tag {
 	margin-top: auto;
 	font-size: 0.78rem;
 	color: #f7e66e;
 }
 
-.hud-footer {
-	grid-area: footer;
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	border-top: 0.08rem solid rgba(247, 230, 110, 0.24);
-	padding: 0.75rem 1rem;
-	gap: 1rem;
-	background-color: rgba(18, 20, 26, 0.9);
-	border-radius: 0.5rem;
-}
+/* ==========================================================================
+   RESPONSIVE (TABLET Y MÓVIL)
+   ========================================================================== */
 
-/* FIN ESTILOS SISTEMA.HTML */
-
-/* En pantallas medianas y móviles apilamos en columna para que no se apriete */
 @media (max-width: 960px) {
 	.hero-screen {
 		flex-direction: column;
@@ -328,6 +501,10 @@ body.no-crt::after {
 	.hud-nav-actions {
 		grid-column: auto;
 		justify-self: center;
+	}
+
+	.hud-hero-grid {
+		grid-template-columns: 1fr;
 	}
 }
 
