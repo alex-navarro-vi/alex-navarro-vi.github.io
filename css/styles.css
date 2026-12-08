@@ -1617,6 +1617,29 @@ textarea:focus-visible {
 }
 
 
+/* =========================================================
+   23. INICIO — LOGO DECORATIVO DEL HERO
+========================================================= */
+
+.hero-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 75%;
+    max-width: 16rem;
+    max-height: 80%;
+    object-fit: contain;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 0 1.5rem rgba(198, 164, 106, 0.12));
+}
+
+@media (max-width: 48rem) {
+    .hero-logo {
+        width: 65%;  
+    }
+}
+
+
 /* 22. AJUSTES FINALES PARA GALERÍA Y TARJETAS */
 @media (max-width: 60rem) {
     .tarjeta-galeria {
