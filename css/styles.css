@@ -1630,7 +1630,6 @@ textarea:focus-visible {
     max-height: 80%;
     object-fit: contain;
     transform: translate(-50%, -50%);
-    filter: drop-shadow(0 0 1.5rem rgba(198, 164, 106, 0.12));
 }
 
 @media (max-width: 48rem) {
