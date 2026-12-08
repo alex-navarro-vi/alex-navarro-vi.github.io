@@ -21,7 +21,7 @@
 
     /* ELEMENTOS */
     --color-borde: #2B333D;
-    --color-online: #A6B4C4;
+    --color-online: #44ff00;
 
     /* ESTRUCTURA */
     --borde-caja: 1px solid var(--color-borde);
