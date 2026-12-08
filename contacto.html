@@ -1,115 +1,163 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Ponte en contacto con Alex Navarro.">
-
+    <meta name="description" content="Contacta con Alex Navarro Viñals para colaboraciones, prácticas o proyectos de desarrollo web y automatización.">
+    <meta name="author" content="Alex Navarro Viñals">
+    <meta name="theme-color" content="#080A0D">
     <title>Contacto | Alex Navarro</title>
-
+    <link rel="icon" href="imagenes/avatar/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/form.js" defer></script>
 </head>
-
 <body>
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
 
     <div class="contenedor-principal">
-
-        <!-- CABECERA -->
         <header class="cabecera">
-
-            <a href="index.html" class="identidad">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <div class="datos-identidad">
-                    <h3 class="titulo-identidad">ALEX NAVARRO</h3>
-
-                    <p class="estado">
-                        <span class="indicador-online"></span>
-                        ONLINE
-                    </p>
-                </div>
-
+            <a class="identidad" href="index.html" aria-label="Alex Navarro, ir al inicio">
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <span class="datos-identidad">
+                    <span class="titulo-identidad">ALEX NAVARRO</span>
+                    <span class="estado"><span class="indicador-online"></span> ONLINE</span>
+                </span>
             </a>
 
-            <nav class="menu-navegacion" aria-label="Navegación principal">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="menu-toggle-barras" aria-hidden="true"></span> MENÚ
+            </button>
 
-                <a href="index.html" class="contenido-menu">INICIO</a>
-
-                <a href="proyectos.html" class="contenido-menu">PROYECTOS</a>
-
-                <a href="galeria.html" class="contenido-menu">GALERÍA</a>
-
-                <a href="sobre-mi.html" class="contenido-menu">JUGADOR</a>
-
-                <a href="contacto.html" class="contenido-menu is-active"
-                   aria-current="page">CONTACTO</a>
-
+            <nav class="menu-navegacion" id="menu-principal" aria-label="Navegación principal">
+                <a class="contenido-menu" href="index.html">INICIO</a>
+                <a class="contenido-menu" href="proyectos.html">PROYECTOS</a>
+                <a class="contenido-menu" href="galeria.html">GALERÍA</a>
+                <a class="contenido-menu" href="sobre-mi.html">JUGADOR</a>
+                <a class="contenido-menu is-active" href="contacto.html" aria-current="page">CONTACTO</a>
             </nav>
-
         </header>
 
-
-        <!-- CONTENIDO PRINCIPAL -->
-        <main class="bloque-principal">
-
-            <!-- INFORMACIÓN DE CONTACTO -->
-            <section class="contacto">
-
-                <div class="encabezado-seccion">
-
-                    <p class="etiqueta-seccion">CONEXIÓN DISPONIBLE</p>
-
-                    <h1 class="titulo-secundario">
-                        Contacto
-                    </h1>
-
-                    <p class="descripcion-seccion">
-                        ¿Tienes una idea o propuesta? Estaré encantado de escucharte.
-                    </p>
-
-                </div>
-
-                <!-- AÑADIR AQUÍ CORREO, REDES SOCIALES O FORMULARIO -->
-
+        <main class="bloque-principal" id="contenido">
+            <section class="pagina-intro">
+                <p class="etiqueta-hero">PORTFOLIO <span>/</span> CONTACTO</p>
+                <h1 class="titulo-principal">Hablemos</h1>
+                <p class="contenido-principal">¿Tienes una propuesta, una oferta de prácticas o simplemente quieres comentar algo? Puedes escribirme por correo o usar el formulario.</p>
             </section>
 
+            <section aria-labelledby="titulo-contacto">
+                <h2 class="visually-hidden" id="titulo-contacto">Datos de contacto y formulario</h2>
+                <div class="contacto-grid">
+                    <!-- Panel de canales directos -->
+                    <article class="panel">
+                        <p class="etiqueta-seccion">MIS CANALES</p>
+                        <h2 class="titulo-secundario">Información de contacto</h2>
+                        <ul class="lista-contacto">
+                            <li>
+                                <a href="mailto:alnavi2904@gmail.com">alnavi2904@gmail.com<span>Escríbeme un correo</span></a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">github.com/alex-navarro-vi<span>Consulta mis repositorios</span></a>
+                            </li>
+                            <li>
+                                <a href="docs/CV_Alex_Navarro_Vinals.pdf" download>Currículum en PDF<span>Descarga mi CV actualizado</span></a>
+                            </li>
+                            <li>
+                                <a href="https://www.google.com/maps/place/Segur+de+Calafell" target="_blank" rel="noopener noreferrer">Segur de Calafell, Tarragona<span>Disponibilidad presencial y remota</span></a>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Formulario con validación HTML5 y JavaScript -->
+                    <article class="panel">
+                        <p class="etiqueta-seccion">ESCRÍBEME</p>
+                        <h2 class="titulo-secundario">Envíame un mensaje</h2>
+
+                        <p class="aviso-formulario">
+                            <strong>Formulario demostrativo:</strong> la validación se realiza en el navegador,
+                            pero el envío real no está conectado a ningún servidor. Para contactar de verdad,
+                            usa el correo electrónico.
+                        </p>
+
+                        <form class="formulario-contacto" action="#" method="post" id="formulario-contacto">
+                            <p class="nota-obligatorios">Los campos marcados con <span class="obligatorio" aria-hidden="true">*</span> son obligatorios.</p>
+
+                            <div class="campo-formulario">
+                                <label for="nombre">Nombre y apellidos <span class="obligatorio" aria-hidden="true">*</span></label>
+                                <input id="nombre" name="nombre" type="text"
+                                       placeholder="Ej.: Alex Navarro Viñals"
+                                       autocomplete="name"
+                                       required minlength="3" maxlength="60"
+                                       pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ' \-]{3,60}"
+                                       aria-describedby="ayuda-nombre">
+                                <p class="ayuda-campo" id="ayuda-nombre">Entre 3 y 60 caracteres: letras, espacios, guiones y apóstrofos.</p>
+                                <p class="error-campo">El nombre debe tener entre 3 y 60 caracteres y solo puede contener letras.</p>
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="correo">Correo electrónico <span class="obligatorio" aria-hidden="true">*</span></label>
+                                <input id="correo" name="correo" type="email"
+                                       placeholder="tu@email.com"
+                                       autocomplete="email"
+                                       required maxlength="100"
+                                       aria-describedby="ayuda-correo">
+                                <p class="ayuda-campo" id="ayuda-correo">Formato esperado: nombre@dominio.com.</p>
+                                <p class="error-campo">Introduce una dirección de correo válida, por ejemplo nombre@dominio.com.</p>
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="asunto">Asunto <span class="obligatorio" aria-hidden="true">*</span></label>
+                                <input id="asunto" name="asunto" type="text"
+                                       placeholder="¿De qué quieres hablar?"
+                                       required minlength="4" maxlength="80"
+                                       aria-describedby="ayuda-asunto">
+                                <p class="ayuda-campo" id="ayuda-asunto">Entre 4 y 80 caracteres.</p>
+                                <p class="error-campo">El asunto debe tener entre 4 y 80 caracteres.</p>
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="mensaje">Tu mensaje <span class="obligatorio" aria-hidden="true">*</span></label>
+                                <textarea id="mensaje" name="mensaje"
+                                          placeholder="Escribe aquí tu mensaje..."
+                                          required minlength="20" maxlength="600"
+                                          rows="6"
+                                          aria-describedby="ayuda-mensaje"></textarea>
+                                <p class="ayuda-campo" id="ayuda-mensaje">Entre 20 y 600 caracteres.</p>
+                                <p class="error-campo">El mensaje debe tener entre 20 y 600 caracteres.</p>
+                            </div>
+
+                            <div class="campo-formulario campo-checkbox">
+                                <input id="privacidad" name="privacidad" type="checkbox" required>
+                                <label for="privacidad">Acepto que mis datos se usen únicamente para responder a este mensaje. <span class="obligatorio" aria-hidden="true">*</span></label>
+                                <p class="error-campo">Debes aceptar la condición para poder enviar el formulario.</p>
+                            </div>
+
+                            <button class="boton boton-principal" type="submit">ENVIAR MENSAJE <span aria-hidden="true">→</span></button>
+
+                            <p class="mensaje-exito" id="mensaje-exito" role="status" hidden>
+                                ¡Gracias! El formulario se ha validado correctamente. Recuerda que el envío real
+                                no está activo: escríbeme a <a href="mailto:alnavi2904@gmail.com">alnavi2904@gmail.com</a>.
+                            </p>
+                        </form>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Información de disponibilidad -->
+            <aside class="panel panel-lateral" aria-labelledby="titulo-disponibilidad">
+                <p class="etiqueta-seccion">DISPONIBILIDAD</p>
+                <h2 class="titulo-secundario" id="titulo-disponibilidad">Abierto a nuevas oportunidades</h2>
+                <p class="descripcion-seccion">Busco mi primera experiencia en el sector tecnológico: prácticas de DAM, soporte técnico junior o desarrollo web. Respondo normalmente en menos de 48 horas.</p>
+            </aside>
         </main>
 
-
-        <!-- FOOTER -->
         <footer class="pie">
-
             <div class="identidad-pie">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <p class="nombre-pie">
-                    <strong>ANV</strong>
-                    <span>|</span>
-                    Alex Navarro
-                </p>
-
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <p class="nombre-pie"><strong>ANV</strong><span>|</span>Alex Navarro</p>
             </div>
-
-            <p class="credito">
-                Made by Alex Navarro · 2026
-            </p>
-
+            <p class="credito">Made by Alex Navarro · 2026 · <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </footer>
-
     </div>
-
 </body>
 </html>

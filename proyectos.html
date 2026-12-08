@@ -1,115 +1,206 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Descubre los proyectos de Alex Navarro.">
-
+    <meta name="description" content="Proyectos de desarrollo web, programación y automatización de Alex Navarro Viñals: On The Go, Bot Moodle para Discord y este portfolio.">
+    <meta name="author" content="Alex Navarro Viñals">
+    <meta name="theme-color" content="#080A0D">
     <title>Proyectos | Alex Navarro</title>
-
+    <link rel="icon" href="imagenes/avatar/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
 </head>
-
 <body>
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
 
     <div class="contenedor-principal">
-
-        <!-- CABECERA -->
         <header class="cabecera">
-
-            <a href="index.html" class="identidad">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <div class="datos-identidad">
-                    <h3 class="titulo-identidad">ALEX NAVARRO</h3>
-
-                    <p class="estado">
-                        <span class="indicador-online"></span>
-                        ONLINE
-                    </p>
-                </div>
-
+            <a class="identidad" href="index.html" aria-label="Alex Navarro, ir al inicio">
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <span class="datos-identidad">
+                    <span class="titulo-identidad">ALEX NAVARRO</span>
+                    <span class="estado"><span class="indicador-online"></span> ONLINE</span>
+                </span>
             </a>
 
-            <nav class="menu-navegacion" aria-label="Navegación principal">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="menu-toggle-barras" aria-hidden="true"></span> MENÚ
+            </button>
 
-                <a href="index.html" class="contenido-menu">INICIO</a>
-
-                <a href="proyectos.html" class="contenido-menu is-active"
-                   aria-current="page">PROYECTOS</a>
-
-                <a href="galeria.html" class="contenido-menu">GALERÍA</a>
-
-                <a href="sobre-mi.html" class="contenido-menu">JUGADOR</a>
-
-                <a href="contacto.html" class="contenido-menu">CONTACTO</a>
-
+            <nav class="menu-navegacion" id="menu-principal" aria-label="Navegación principal">
+                <a class="contenido-menu" href="index.html">INICIO</a>
+                <a class="contenido-menu is-active" href="proyectos.html" aria-current="page">PROYECTOS</a>
+                <a class="contenido-menu" href="galeria.html">GALERÍA</a>
+                <a class="contenido-menu" href="sobre-mi.html">JUGADOR</a>
+                <a class="contenido-menu" href="contacto.html">CONTACTO</a>
             </nav>
-
         </header>
 
-
-        <!-- CONTENIDO PRINCIPAL -->
-        <main class="bloque-principal">
-
-            <!-- CONTENIDO DE PROYECTOS -->
-            <section class="proyectos-destacados">
-
-                <div class="encabezado-seccion">
-
-                    <p class="etiqueta-seccion">TRABAJO Y DESARROLLO</p>
-
-                    <h1 class="titulo-secundario">
-                        Mis proyectos
-                    </h1>
-
-                    <p class="descripcion-seccion">
-                        Aquí encontrarás algunos de mis trabajos y proyectos personales.
-                    </p>
-
-                </div>
-
-                <!-- AÑADIR AQUÍ LOS PROYECTOS -->
-
+        <main class="bloque-principal" id="contenido">
+            <section class="pagina-intro">
+                <p class="etiqueta-hero">PORTFOLIO <span>/</span> PROYECTOS</p>
+                <h1 class="titulo-principal">Mis proyectos</h1>
+                <p class="contenido-principal">Una selección de los proyectos en los que he trabajado, las tecnologías que he utilizado y los retos que he resuelto en cada uno.</p>
             </section>
 
+            <section class="proyectos-destacados" aria-labelledby="titulo-proyectos">
+                <header class="encabezado-seccion">
+                    <p class="etiqueta-seccion">TRABAJOS Y EXPERIMENTOS</p>
+                    <h2 class="titulo-secundario" id="titulo-proyectos">Proyectos desarrollados</h2>
+                    <p class="descripcion-seccion">Filtra por tipo de proyecto para ver solo lo que te interesa.</p>
+                </header>
+
+                <!-- Los filtros funcionan con JavaScript (js/main.js) -->
+                <div class="filtros-proyectos" role="group" aria-label="Filtrar proyectos por categoría">
+                    <button class="filtro activo" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+                    <button class="filtro" type="button" data-filtro="web" aria-pressed="false">Desarrollo web</button>
+                    <button class="filtro" type="button" data-filtro="automatizacion" aria-pressed="false">Automatización</button>
+                    <button class="filtro" type="button" data-filtro="otros" aria-pressed="false">Otros</button>
+                </div>
+
+                <div class="grid-proyectos" id="lista-proyectos">
+                    <!-- Proyecto 1: On The Go -->
+                    <article class="tarjeta-proyecto" id="on-the-go" data-categoria="web">
+                        <a class="miniatura-proyecto" href="galeria.html" aria-label="Ver capturas de On The Go en la galería">
+                            <img src="imagenes/galeria/on-the-go-principal.png"
+                                 alt="Panel principal de On The Go con asignaturas y progreso de estudio"
+                                 width="1777" height="1312" loading="lazy">
+                        </a>
+                        <div class="contenido-proyecto">
+                            <p class="etiqueta-proyecto">DESARROLLO WEB</p>
+                            <h3 class="titulo-proyecto">On The Go</h3>
+                            <p class="descripcion-proyecto">Aplicación web de estudio que permite crear asignaturas, guardar preguntas y apuntes, y practicar con sesiones cronometradas. Incluye explorador de preguntas y sincronización de datos.</p>
+                            <ul class="etiquetas-tecnologia">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Flask</li>
+                            </ul>
+                            <a class="enlace-proyecto" href="galeria.html">VER CAPTURAS <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2: Bot Moodle para Discord -->
+                    <article class="tarjeta-proyecto" id="bot-moodle" data-categoria="automatizacion">
+                        <a class="miniatura-proyecto" href="galeria.html" aria-label="Ver capturas del Bot Moodle en la galería">
+                            <img src="imagenes/galeria/bot-moodle-canal-entregas.png"
+                                 alt="Canal de Discord con los mensajes automáticos del Bot Moodle"
+                                 width="983" height="845" loading="lazy">
+                        </a>
+                        <div class="contenido-proyecto">
+                            <p class="etiqueta-proyecto">AUTOMATIZACIÓN</p>
+                            <h3 class="titulo-proyecto">Bot Moodle → Discord</h3>
+                            <p class="descripcion-proyecto">Script en Python que descarga el calendario privado de Moodle en formato ICS, detecta las entregas futuras y las publica como avisos en un canal de Discord mediante un webhook. Se ejecuta solo con GitHub Actions dos veces al día y guarda las credenciales en Secrets.</p>
+                            <ul class="etiquetas-tecnologia">
+                                <li>Python</li><li>GitHub Actions</li><li>API de Discord</li><li>iCalendar</li>
+                            </ul>
+                            <a class="enlace-proyecto" href="galeria.html">VER CAPTURAS <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 3: Portfolio personal -->
+                    <article class="tarjeta-proyecto" id="portfolio" data-categoria="web">
+                        <a class="miniatura-proyecto" href="index.html" aria-label="Ver la página de inicio del portfolio">
+                            <img src="imagenes/galeria/portfolio-inicio.png"
+                                 alt="Página de inicio de este portfolio con el diseño GAME//PORTAL"
+                                 width="1250" height="875" loading="lazy">
+                        </a>
+                        <div class="contenido-proyecto">
+                            <p class="etiqueta-proyecto">DESARROLLO WEB</p>
+                            <h3 class="titulo-proyecto">Portfolio personal</h3>
+                            <p class="descripcion-proyecto">Sitio web estático de cinco páginas con diseño propio, galería interactiva, tabla de proyectos, formulario validado y adaptación a móvil, tableta y escritorio. Publicado con GitHub Pages.</p>
+                            <ul class="etiquetas-tecnologia">
+                                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>GitHub Pages</li>
+                            </ul>
+                            <a class="enlace-proyecto" href="index.html">VER PROYECTO <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <!-- Espacio reservado para el siguiente proyecto -->
+                    <article class="tarjeta-proyecto" data-categoria="otros">
+                        <div class="miniatura-proyecto miniatura-vacia" aria-hidden="true"><span>PRÓXIMAMENTE</span></div>
+                        <div class="contenido-proyecto">
+                            <p class="etiqueta-proyecto">EN DESARROLLO</p>
+                            <h3 class="titulo-proyecto">Próximo proyecto</h3>
+                            <p class="descripcion-proyecto">Este espacio queda reservado para el siguiente experimento: una herramienta de escritorio para organizar apuntes y tareas.</p>
+                            <span class="etiqueta-estado">En diseño</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Tabla resumen: requisito de la práctica -->
+            <section aria-labelledby="titulo-tabla">
+                <header class="encabezado-seccion">
+                    <p class="etiqueta-seccion">RESUMEN TÉCNICO</p>
+                    <h2 class="titulo-secundario" id="titulo-tabla">Proyectos de un vistazo</h2>
+                    <p class="descripcion-seccion">Comparación rápida de tecnologías, año y estado de cada proyecto.</p>
+                </header>
+
+                <div class="tabla-responsiva">
+                    <table class="tabla-proyectos">
+                        <caption>Resumen de los proyectos desarrollados durante el curso 2026</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Proyecto</th>
+                                <th scope="col">Tipo</th>
+                                <th scope="col">Tecnologías</th>
+                                <th scope="col">Año</th>
+                                <th scope="col">Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">On The Go</th>
+                                <td data-label="Tipo">Aplicación web</td>
+                                <td data-label="Tecnologías">HTML, CSS, JavaScript, Flask</td>
+                                <td data-label="Año">2026</td>
+                                <td data-label="Estado"><span class="etiqueta-estado estado-ok">Publicado</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Bot Moodle → Discord</th>
+                                <td data-label="Tipo">Automatización</td>
+                                <td data-label="Tecnologías">Python, GitHub Actions, Discord, iCalendar</td>
+                                <td data-label="Año">2026</td>
+                                <td data-label="Estado"><span class="etiqueta-estado estado-ok">Activo</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Portfolio personal</th>
+                                <td data-label="Tipo">Sitio web</td>
+                                <td data-label="Tecnologías">HTML, CSS, JavaScript</td>
+                                <td data-label="Año">2026</td>
+                                <td data-label="Estado"><span class="etiqueta-estado estado-ok">Publicado</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Herramienta de apuntes</th>
+                                <td data-label="Tipo">Aplicación de escritorio</td>
+                                <td data-label="Tecnologías">Por definir</td>
+                                <td data-label="Año">2026</td>
+                                <td data-label="Estado"><span class="etiqueta-estado estado-pendiente">En diseño</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Información complementaria -->
+            <aside class="panel panel-lateral" aria-labelledby="titulo-recursos">
+                <p class="etiqueta-seccion">RECURSOS</p>
+                <h2 class="titulo-secundario" id="titulo-recursos">Repositorios y documentación</h2>
+                <ul class="lista-recursos">
+                    <li><a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">Perfil de GitHub<span>github.com/alex-navarro-vi</span></a></li>
+                    <li><span class="recurso-privado">Repositorio del Bot Moodle<span>Proyecto privado · acceso bajo petición</span></span></li>
+                    <li><a href="docs/CV_Alex_Navarro_Vinals.pdf" download>Currículum en PDF<span>Descargar CV actualizado</span></a></li>
+                    <li><a href="mailto:alnavi2904@gmail.com">Correo electrónico<span>alnavi2904@gmail.com</span></a></li>
+                </ul>
+            </aside>
         </main>
 
-
-        <!-- FOOTER -->
         <footer class="pie">
-
             <div class="identidad-pie">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <p class="nombre-pie">
-                    <strong>ANV</strong>
-                    <span>|</span>
-                    Alex Navarro
-                </p>
-
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <p class="nombre-pie"><strong>ANV</strong><span>|</span>Alex Navarro</p>
             </div>
-
-            <p class="credito">
-                Made by Alex Navarro · 2026
-            </p>
-
+            <p class="credito">Made by Alex Navarro · 2026 · <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </footer>
-
     </div>
-
 </body>
 </html>

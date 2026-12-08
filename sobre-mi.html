@@ -1,122 +1,139 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Conoce más sobre Alex Navarro.">
-
-    <title>Jugador | Alex Navarro</title>
-
+    <meta name="description" content="Perfil de Alex Navarro Viñals: formación en DAM e Ingeniería Informática, habilidades técnicas, idiomas y objetivos profesionales.">
+    <meta name="author" content="Alex Navarro Viñals">
+    <meta name="theme-color" content="#080A0D">
+    <title>Sobre mí | Alex Navarro</title>
+    <link rel="icon" href="imagenes/avatar/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
 </head>
-
 <body>
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
 
     <div class="contenedor-principal">
-
-        <!-- CABECERA -->
         <header class="cabecera">
-
-            <a href="index.html" class="identidad">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <div class="datos-identidad">
-                    <h3 class="titulo-identidad">ALEX NAVARRO</h3>
-
-                    <p class="estado">
-                        <span class="indicador-online"></span>
-                        ONLINE
-                    </p>
-                </div>
-
+            <a class="identidad" href="index.html" aria-label="Alex Navarro, ir al inicio">
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <span class="datos-identidad">
+                    <span class="titulo-identidad">ALEX NAVARRO</span>
+                    <span class="estado"><span class="indicador-online"></span> ONLINE</span>
+                </span>
             </a>
 
-            <nav class="menu-navegacion" aria-label="Navegación principal">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="menu-toggle-barras" aria-hidden="true"></span> MENÚ
+            </button>
 
-                <a href="index.html" class="contenido-menu">INICIO</a>
-
-                <a href="proyectos.html" class="contenido-menu">PROYECTOS</a>
-
-                <a href="galeria.html" class="contenido-menu">GALERÍA</a>
-
-                <a href="sobre-mi.html" class="contenido-menu is-active"
-                   aria-current="page">JUGADOR</a>
-
-                <a href="contacto.html" class="contenido-menu">CONTACTO</a>
-
+            <nav class="menu-navegacion" id="menu-principal" aria-label="Navegación principal">
+                <a class="contenido-menu" href="index.html">INICIO</a>
+                <a class="contenido-menu" href="proyectos.html">PROYECTOS</a>
+                <a class="contenido-menu" href="galeria.html">GALERÍA</a>
+                <a class="contenido-menu is-active" href="sobre-mi.html" aria-current="page">JUGADOR</a>
+                <a class="contenido-menu" href="contacto.html">CONTACTO</a>
             </nav>
-
         </header>
 
-
-        <!-- CONTENIDO PRINCIPAL -->
-        <main class="bloque-principal">
-
-            <!-- PRESENTACIÓN PERSONAL -->
-            <section class="presentacion-personal">
-
-                <div class="contenido-presentacion">
-
-                    <p class="etiqueta-seccion">PERFIL DEL JUGADOR</p>
-
-                    <h1 class="titulo-secundario">
-                        Sobre mí
-                    </h1>
-
-                    <p>
-                        Aquí podrás conocer más sobre mí, mis intereses,
-                        mi formación y mi trayectoria.
-                    </p>
-
-                    <!-- AÑADIR AQUÍ MÁS INFORMACIÓN PERSONAL -->
-
-                </div>
-
-                <span class="presentacion-decoracion" aria-hidden="true">
-                    ANV
-                </span>
-
+        <main class="bloque-principal" id="contenido">
+            <section class="pagina-intro">
+                <p class="etiqueta-hero">PLAYER PROFILE <span>/</span> SOBRE MÍ</p>
+                <h1 class="titulo-principal">Sobre mí</h1>
+                <p class="contenido-principal">Mi perfil, mi formación, las tecnologías con las que trabajo y lo que quiero conseguir en los próximos años.</p>
             </section>
 
-            <!-- AÑADIR AQUÍ MÁS SECCIONES SOBRE TI -->
+            <section aria-labelledby="titulo-perfil">
+                <h2 class="visually-hidden" id="titulo-perfil">Perfil profesional</h2>
+                <div class="sobre-grid">
+                    <article class="tarjeta-perfil">
+                        <div class="avatar-perfil" aria-hidden="true">AN</div>
+                        <div>
+                            <h2>Mi perfil</h2>
+                            <p>Soy Alex Navarro Viñals, de Segur de Calafell (Tarragona). Estudio el Grado Superior en Desarrollo de Aplicaciones Multiplataforma y antes cursé tres años de Ingeniería Informática en la Universidad La Salle.</p>
+                        </div>
+                    </article>
 
+                    <article class="tarjeta-habilidades">
+                        <h2>Mis habilidades</h2>
+                        <p class="descripcion-seccion">Lenguajes y herramientas que he usado en clase o en proyectos propios.</p>
+                        <ul class="lista-habilidades">
+                            <li>Java</li>
+                            <li>Python</li>
+                            <li>C</li>
+                            <li>C#</li>
+                            <li class="destacada">JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>SQL</li>
+                            <li>Git</li>
+                            <li>Linux</li>
+                            <li>Windows</li>
+                            <li>Lua</li>
+                        </ul>
+                    </article>
+
+                    <article class="tarjeta-trayectoria">
+                        <h2>Formación y trayectoria</h2>
+                        <ol class="lista-trayectoria">
+                            <li>
+                                <strong>Grado Superior en DAM</strong>
+                                Desarrollo de Aplicaciones Multiplataforma · En curso (finalización 2028)
+                            </li>
+                            <li>
+                                <strong>Ingeniería Informática</strong>
+                                Universidad La Salle · Tres años cursados
+                            </li>
+                            <li>
+                                <strong>Bachillerato</strong>
+                                Finalizado
+                            </li>
+                            <li>
+                                <strong>Proyectos personales</strong>
+                                Práctica continua de desarrollo web y automatización
+                            </li>
+                        </ol>
+                    </article>
+
+                    <article class="tarjeta-objetivos">
+                        <h2>Mis objetivos</h2>
+                        <p>Terminar DAM con un buen portfolio de proyectos, conseguir mi primera experiencia profesional como desarrollador junior y seguir especializándome en desarrollo web y automatización.</p>
+                        <h3 class="subtitulo-tarjeta">Idiomas</h3>
+                        <ul class="lista-idiomas">
+                            <li><strong>Catalán</strong><span>Nativo</span></li>
+                            <li><strong>Español</strong><span>Nativo</span></li>
+                            <li><strong>Inglés</strong><span>B1</span></li>
+                            <li><strong>Alemán</strong><span>A1</span></li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Información complementaria del perfil -->
+            <aside class="panel panel-lateral" aria-labelledby="titulo-datos">
+                <p class="etiqueta-seccion">DATOS RÁPIDOS</p>
+                <h2 class="titulo-secundario" id="titulo-datos">Disponibilidad y contacto</h2>
+                <dl class="lista-datos">
+                    <div><dt>Ubicación</dt><dd>Segur de Calafell, Tarragona</dd></div>
+                    <div><dt>Disponibilidad</dt><dd>Prácticas o primer empleo junior</dd></div>
+                    <div><dt>Jornada</dt><dd>Mañanas o fin de semana</dd></div>
+                    <div><dt>Correo</dt><dd><a href="mailto:alnavi2904@gmail.com">alnavi2904@gmail.com</a></dd></div>
+                </dl>
+                <div class="acciones-hero">
+                    <a class="boton boton-principal" href="docs/CV_Alex_Navarro_Vinals.pdf" download>DESCARGAR CV <span aria-hidden="true">↓</span></a>
+                    <a class="boton boton-secundario" href="contacto.html">CONTACTAR</a>
+                </div>
+            </aside>
         </main>
 
-
-        <!-- FOOTER -->
         <footer class="pie">
-
             <div class="identidad-pie">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <p class="nombre-pie">
-                    <strong>ANV</strong>
-                    <span>|</span>
-                    Alex Navarro
-                </p>
-
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <p class="nombre-pie"><strong>ANV</strong><span>|</span>Alex Navarro</p>
             </div>
-
-            <p class="credito">
-                Made by Alex Navarro · 2026
-            </p>
-
+            <p class="credito">Made by Alex Navarro · 2026 · <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </footer>
-
     </div>
-
 </body>
 </html>

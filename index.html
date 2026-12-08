@@ -1,410 +1,153 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Portfolio personal de Alex Navarro Viñals. Proyectos, tecnología y desarrollo de software.">
-
-    <meta name="theme-color" content="#101316">
-
-    <title>ANV | GAME//PORTAL</title>
-
+    <meta name="description" content="Portfolio personal de Alex Navarro Viñals, estudiante de Desarrollo de Aplicaciones Multiplataforma: proyectos web, automatizaciones y trabajos de programación.">
+    <meta name="author" content="Alex Navarro Viñals">
+    <meta name="theme-color" content="#080A0D">
+    <meta property="og:title" content="Alex Navarro · GAME//PORTAL">
+    <meta property="og:description" content="Portfolio de proyectos de desarrollo web y automatización de Alex Navarro Viñals.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="imagenes/galeria/on-the-go-principal.png">
+    <title>Inicio | Alex Navarro</title>
+    <link rel="icon" href="imagenes/avatar/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
 </head>
-
 <body>
+    <!-- Enlace de salto para navegación con teclado -->
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
 
     <div class="contenedor-principal">
-
-        <!-- =========================
-             CABECERA
-        ========================== -->
-
+        <!-- CABECERA COMÚN A TODAS LAS PÁGINAS -->
         <header class="cabecera">
-
-            <a href="index.html" class="identidad"
-                aria-label="Alex Navarro - Inicio">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt=""
-                    class="logo"
-                >
-
-                <div class="datos-identidad">
-
-                    <p class="titulo-identidad">
-                        <strong>ALEX NAVARRO</strong>
-                    </p>
-
-                    <p class="estado">
-                        <span class="indicador-online"
-                            aria-hidden="true"></span>
-                        ONLINE
-                    </p>
-
-                </div>
-
+            <a class="identidad" href="index.html" aria-label="Alex Navarro, ir al inicio">
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <span class="datos-identidad">
+                    <span class="titulo-identidad">ALEX NAVARRO</span>
+                    <span class="estado"><span class="indicador-online"></span> ONLINE</span>
+                </span>
             </a>
 
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="menu-toggle-barras" aria-hidden="true"></span> MENÚ
+            </button>
 
-            <nav class="menu-navegacion"
-                aria-label="Navegación principal">
-
-                <a href="index.html"
-                    class="contenido-menu is-active"
-                    aria-current="page">
-                    INICIO
-                </a>
-
-                <a href="proyectos.html" class="contenido-menu">
-                    PROYECTOS
-                </a>
-
-                <a href="galeria.html" class="contenido-menu">
-                    GALERÍA
-                </a>
-
-                <a href="sobre-mi.html" class="contenido-menu">
-                    JUGADOR
-                </a>
-
-                <a href="contacto.html" class="contenido-menu">
-                    CONTACTO
-                </a>
-
+            <nav class="menu-navegacion" id="menu-principal" aria-label="Navegación principal">
+                <a class="contenido-menu is-active" href="index.html" aria-current="page">INICIO</a>
+                <a class="contenido-menu" href="proyectos.html">PROYECTOS</a>
+                <a class="contenido-menu" href="galeria.html">GALERÍA</a>
+                <a class="contenido-menu" href="sobre-mi.html">JUGADOR</a>
+                <a class="contenido-menu" href="contacto.html">CONTACTO</a>
             </nav>
-
         </header>
 
-
-        <!-- =========================
-             CONTENIDO PRINCIPAL
-        ========================== -->
-
-        <main class="bloque-principal">
-
-
-            <!-- =========================
-                 HERO / PRESENTACIÓN
-            ========================== -->
-
-            <section class="hero"
-                aria-labelledby="titulo-principal">
-
+        <main class="bloque-principal" id="contenido">
+            <!-- PORTADA: presentación principal -->
+            <section class="hero">
                 <div class="hero-contenido">
-
-                    <p class="etiqueta-hero">
-                        PLAYER PROFILE
-                        <span>/</span>
-                        SYSTEM ONLINE
-                    </p>
-
-                    <h1 class="titulo-principal"
-                        id="titulo-principal">
-                        ¡Bienvenido!
-                    </h1>
-
-                    <p class="contenido-principal">
-                        Soy Alex, estudiante de Ingeniería Informática
-                        interesado en el desarrollo de software,
-                        los videojuegos y la tecnología.
-                    </p>
-
+                    <p class="etiqueta-hero">PLAYER PROFILE <span>/</span> SYSTEM ONLINE</p>
+                    <h1 class="titulo-principal">¡Bienvenido!</h1>
+                    <p class="contenido-principal">Soy Alex, estudiante de Desarrollo de Aplicaciones Multiplataforma. Me interesan el desarrollo de software, la automatización y los videojuegos, y me gusta convertir ideas en proyectos reales.</p>
                     <div class="acciones-hero">
-
-                        <a href="proyectos.html"
-                            class="boton boton-principal">
-                            EXPLORAR PROYECTOS
-                            <span aria-hidden="true">→</span>
-                        </a>
-
-                        <a href="sobre-mi.html"
-                            class="boton boton-secundario">
-                            SOBRE MÍ
-                        </a>
-
+                        <a class="boton boton-principal" href="proyectos.html">EXPLORAR PROYECTOS <span aria-hidden="true">→</span></a>
+                        <a class="boton boton-secundario" href="sobre-mi.html">SOBRE MÍ</a>
                     </div>
-
                 </div>
-
-                <div class="hero-decoracion"
-                    aria-hidden="true">
-
-                    <span class="hero-linea"></span>
-
-                </div>
-
+                <div class="hero-decoracion" aria-hidden="true"><span class="hero-linea"></span></div>
             </section>
 
-
-            <!-- =========================
-                 ESTADÍSTICAS
-            ========================== -->
-
-            <section class="estadisticas"
-                aria-label="Resumen del perfil">
-
+            <!-- Estadísticas generales del portfolio -->
+            <section class="estadisticas" aria-label="Estadísticas del portfolio">
                 <dl class="lista-estadisticas">
-
                     <div class="estadistica">
-
-                        <dt>PROYECTOS</dt>
-
-                        <dd>02</dd>
-
-                        <p>Proyectos destacados</p>
-
+                        <dt>Proyectos</dt>
+                        <dd>03</dd>
+                        <dd class="detalle-estadistica">Proyectos publicados</dd>
                     </div>
-
-
                     <div class="estadistica">
-
-                        <dt>TECNOLOGÍAS</dt>
-
-                        <dd>08+</dd>
-
-                        <p>Tecnologías en aprendizaje</p>
-
+                        <dt>Tecnologías</dt>
+                        <dd>10+</dd>
+                        <dd class="detalle-estadistica">Lenguajes y herramientas</dd>
                     </div>
-
-
                     <div class="estadistica">
-
-                        <dt>OBJETIVO ACTUAL</dt>
-
+                        <dt>Objetivo actual</dt>
                         <dd>01</dd>
-
-                        <p>Seguir aprendiendo y creando</p>
-
+                        <dd class="detalle-estadistica">Terminar el grado superior DAM</dd>
                     </div>
-
                 </dl>
-
             </section>
 
-
-            <!-- =========================
-                 PROYECTOS DESTACADOS
-            ========================== -->
-
-            <section class="proyectos-destacados"
-                aria-labelledby="titulo-proyectos">
-
-                <div class="encabezado-seccion">
-
-                    <p class="etiqueta-seccion">
-                        TRABAJO SELECCIONADO
-                    </p>
-
-                    <h2 class="titulo-secundario"
-                        id="titulo-proyectos">
-                        Proyectos destacados
-                    </h2>
-
-                    <p class="descripcion-seccion">
-                        Algunas de las ideas y proyectos que he
-                        desarrollado y llevado a la práctica.
-                    </p>
-
-                </div>
-
+            <!-- Proyectos destacados -->
+            <section class="proyectos-destacados" aria-labelledby="titulo-destacados">
+                <header class="encabezado-seccion">
+                    <p class="etiqueta-seccion">TRABAJO SELECCIONADO</p>
+                    <h2 class="titulo-secundario" id="titulo-destacados">Proyectos destacados</h2>
+                    <p class="descripcion-seccion">Dos proyectos que resumen mi forma de trabajar: una aplicación web de estudio y una automatización para no perder ninguna entrega.</p>
+                </header>
 
                 <div class="contenedor-proyectos">
-
-
-                    <!-- PROYECTO 1 -->
-
                     <article class="proyecto">
-
-                        <div class="imagen-proyecto imagen-on-the-go"
-                            aria-hidden="true">
-
-                            <span>ON THE GO</span>
-
-                        </div>
-
+                        <a class="miniatura-proyecto" href="proyectos.html#on-the-go" aria-label="Ver el proyecto On The Go">
+                            <img src="imagenes/galeria/on-the-go-principal.png"
+                                 alt="Pantalla principal de la aplicación web On The Go con el panel de estudio"
+                                 width="1777" height="1312" loading="lazy">
+                        </a>
                         <div class="contenido-proyecto">
-
-                            <p class="etiqueta-proyecto">
-                                DESARROLLO WEB
-                            </p>
-
-                            <h3 class="titulo-proyecto">
-                                On The Go
-                            </h3>
-
-                            <p class="descripcion-proyecto">
-                                Aplicación web para gestionar y
-                                planificar viajes y experiencias.
-                            </p>
-
-                            <a href="proyectos.html"
-                                class="enlace-proyecto">
-                                VER PROYECTO
-                                <span aria-hidden="true">→</span>
-                            </a>
-
+                            <p class="etiqueta-proyecto">DESARROLLO WEB</p>
+                            <h3 class="titulo-proyecto">On The Go</h3>
+                            <p class="descripcion-proyecto">Aplicación web para organizar el estudio por asignaturas, con preguntas, apuntes y sesiones cronometradas.</p>
+                            <a class="enlace-proyecto" href="proyectos.html#on-the-go">VER PROYECTO <span aria-hidden="true">→</span></a>
                         </div>
-
                     </article>
 
-
-                    <!-- PROYECTO 2 -->
-
                     <article class="proyecto">
-
-                        <div class="imagen-proyecto imagen-discord-bot"
-                            aria-hidden="true">
-
-                            <span>DISCORD BOT</span>
-
-                        </div>
-
+                        <a class="miniatura-proyecto" href="proyectos.html#bot-moodle" aria-label="Ver el proyecto Bot Moodle para Discord">
+                            <img src="imagenes/galeria/bot-moodle-avisos-discord.png"
+                                 alt="Mensajes de aviso del Bot Moodle en el canal de Discord de entregas"
+                                 width="751" height="1025" loading="lazy">
+                        </a>
                         <div class="contenido-proyecto">
-
-                            <p class="etiqueta-proyecto">
-                                AUTOMATIZACIÓN
-                            </p>
-
-                            <h3 class="titulo-proyecto">
-                                Discord Task Bot
-                            </h3>
-
-                            <p class="descripcion-proyecto">
-                                Bot de Discord para automatizar tareas
-                                y gestionar un servidor.
-                            </p>
-
-                            <a href="proyectos.html"
-                                class="enlace-proyecto">
-                                VER PROYECTO
-                                <span aria-hidden="true">→</span>
-                            </a>
-
+                            <p class="etiqueta-proyecto">AUTOMATIZACIÓN</p>
+                            <h3 class="titulo-proyecto">Bot Moodle → Discord</h3>
+                            <p class="descripcion-proyecto">Bot que lee el calendario de Moodle y avisa por Discord de las entregas próximas antes de que venzan.</p>
+                            <a class="enlace-proyecto" href="proyectos.html#bot-moodle">VER PROYECTO <span aria-hidden="true">→</span></a>
                         </div>
-
                     </article>
-
                 </div>
-
             </section>
 
-
-            <!-- =========================
-                 SOBRE MÍ
-            ========================== -->
-
-            <section class="presentacion-personal"
-                aria-labelledby="titulo-presentacion">
-
+            <!-- Presentación personal breve -->
+            <section class="presentacion-personal" aria-labelledby="titulo-presentacion">
                 <div class="contenido-presentacion">
-
-                    <p class="etiqueta-seccion">
-                        CONOCE AL JUGADOR
-                    </p>
-
-                    <h2 class="titulo-secundario"
-                        id="titulo-presentacion">
-                        Un poco sobre mí
-                    </h2>
-
-                    <p>
-                        Me apasionan la tecnología, los videojuegos
-                        y el desarrollo de software. Siempre estoy
-                        aprendiendo y buscando nuevas formas de
-                        mejorar mis habilidades.
-                    </p>
-
-                    <a href="sobre-mi.html"
-                        class="boton boton-secundario">
-                        CONOCER MÁS
-                        <span aria-hidden="true">→</span>
-                    </a>
-
+                    <p class="etiqueta-seccion">CONOCE AL JUGADOR</p>
+                    <h2 class="titulo-secundario" id="titulo-presentacion">Un poco sobre mí</h2>
+                    <p>Estudio DAM y he cursado tres años de Ingeniería Informática. Me gusta aprender construyendo: cada proyecto es una excusa para investigar una tecnología nueva y dejarla funcionando de verdad.</p>
+                    <a class="boton boton-secundario" href="sobre-mi.html">CONOCER MÁS <span aria-hidden="true">→</span></a>
                 </div>
-
-                <div class="presentacion-decoracion"
-                    aria-hidden="true">
-
-                    <span>ANV</span>
-
-                </div>
-
+                <span class="presentacion-decoracion" aria-hidden="true">ANV</span>
             </section>
 
-
-            <!-- =========================
-                 CONTACTO
-            ========================== -->
-
-            <section class="mensaje-final"
-                aria-labelledby="titulo-final">
-
+            <!-- Llamada a la acción final -->
+            <section class="mensaje-final">
                 <div class="mensaje-contenido">
-
-                    <p class="etiqueta-seccion">
-                        ¿HABLAMOS?
-                    </p>
-
-                    <h2 class="titulo-secundario"
-                        id="titulo-final">
-                        Cada proyecto empieza con una idea.
-                    </h2>
-
-                    <p class="contenido-final">
-                        Gracias por visitar mi portfolio.
-                        Si quieres conocer más sobre mi trabajo
-                        o ponerte en contacto conmigo, estaré
-                        encantado de escucharte.
-                    </p>
-
+                    <p class="etiqueta-seccion">¿HABLAMOS?</p>
+                    <h2 class="titulo-secundario">Cada proyecto empieza con una idea.</h2>
+                    <p class="contenido-final">Gracias por visitar mi portfolio. Si quieres conocer más sobre mi trabajo o proponerme una colaboración, estaré encantado de escucharte.</p>
                 </div>
-
-                <a href="contacto.html"
-                    class="boton boton-principal">
-                    CONTACTAR
-                    <span aria-hidden="true">→</span>
-                </a>
-
+                <a class="boton boton-principal" href="contacto.html">CONTACTAR <span aria-hidden="true">→</span></a>
             </section>
-
         </main>
 
-
-        <!-- =========================
-             PIE DE PÁGINA
-        ========================== -->
-
+        <!-- PIE COMÚN A TODAS LAS PÁGINAS -->
         <footer class="pie">
-
             <div class="identidad-pie">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt=""
-                    class="logo"
-                >
-
-                <p class="nombre-pie">
-                    <strong>ANV</strong>
-                    <span>|</span>
-                    Alex Navarro Viñals
-                </p>
-
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <p class="nombre-pie"><strong>ANV</strong><span>|</span>Alex Navarro</p>
             </div>
-
-            <p class="credito">
-                Made by Alex Navarro · 2026
-            </p>
-
+            <p class="credito">Made by Alex Navarro · 2026 · <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </footer>
-
     </div>
-
 </body>
 </html>

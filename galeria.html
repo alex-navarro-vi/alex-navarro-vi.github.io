@@ -1,115 +1,214 @@
-
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Galería personal de Alex Navarro.">
-
+    <meta name="description" content="Galería de capturas de los proyectos de Alex Navarro: On The Go, el Bot Moodle para Discord y este portfolio.">
+    <meta name="author" content="Alex Navarro Viñals">
+    <meta name="theme-color" content="#080A0D">
     <title>Galería | Alex Navarro</title>
-
+    <link rel="icon" href="imagenes/avatar/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
 </head>
-
 <body>
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
 
     <div class="contenedor-principal">
-
-        <!-- CABECERA -->
         <header class="cabecera">
-
-            <a href="index.html" class="identidad">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <div class="datos-identidad">
-                    <h3 class="titulo-identidad">ALEX NAVARRO</h3>
-
-                    <p class="estado">
-                        <span class="indicador-online"></span>
-                        ONLINE
-                    </p>
-                </div>
-
+            <a class="identidad" href="index.html" aria-label="Alex Navarro, ir al inicio">
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <span class="datos-identidad">
+                    <span class="titulo-identidad">ALEX NAVARRO</span>
+                    <span class="estado"><span class="indicador-online"></span> ONLINE</span>
+                </span>
             </a>
 
-            <nav class="menu-navegacion" aria-label="Navegación principal">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="menu-toggle-barras" aria-hidden="true"></span> MENÚ
+            </button>
 
-                <a href="index.html" class="contenido-menu">INICIO</a>
-
-                <a href="proyectos.html" class="contenido-menu">PROYECTOS</a>
-
-                <a href="galeria.html" class="contenido-menu is-active"
-                   aria-current="page">GALERÍA</a>
-
-                <a href="sobre-mi.html" class="contenido-menu">JUGADOR</a>
-
-                <a href="contacto.html" class="contenido-menu">CONTACTO</a>
-
+            <nav class="menu-navegacion" id="menu-principal" aria-label="Navegación principal">
+                <a class="contenido-menu" href="index.html">INICIO</a>
+                <a class="contenido-menu" href="proyectos.html">PROYECTOS</a>
+                <a class="contenido-menu is-active" href="galeria.html" aria-current="page">GALERÍA</a>
+                <a class="contenido-menu" href="sobre-mi.html">JUGADOR</a>
+                <a class="contenido-menu" href="contacto.html">CONTACTO</a>
             </nav>
-
         </header>
 
-
-        <!-- CONTENIDO PRINCIPAL -->
-        <main class="bloque-principal">
-
-            <!-- CONTENIDO DE GALERÍA -->
-            <section class="galeria">
-
-                <div class="encabezado-seccion">
-
-                    <p class="etiqueta-seccion">ARCHIVO VISUAL</p>
-
-                    <h1 class="titulo-secundario">
-                        Mi galería
-                    </h1>
-
-                    <p class="descripcion-seccion">
-                        Una recopilación de imágenes, diseños y otros contenidos.
-                    </p>
-
-                </div>
-
-                <!-- AÑADIR AQUÍ LAS IMÁGENES Y ELEMENTOS DE LA GALERÍA -->
-
+        <main class="bloque-principal" id="contenido">
+            <section class="pagina-intro">
+                <p class="etiqueta-hero">PORTFOLIO <span>/</span> GALERÍA</p>
+                <h1 class="titulo-principal">Galería</h1>
+                <p class="contenido-principal">Capturas reales de los proyectos: la interfaz de On The Go, los avisos del Bot Moodle en Discord y el resultado de la automatización en GitHub. Pulsa en cualquier imagen para ampliarla.</p>
             </section>
 
+            <section aria-labelledby="titulo-galeria">
+                <header class="encabezado-seccion">
+                    <p class="etiqueta-seccion">SELECCIÓN VISUAL</p>
+                    <h2 class="titulo-secundario" id="titulo-galeria">Mis trabajos</h2>
+                    <p class="descripcion-seccion">Diez capturas organizadas con Flexbox, con superposición de texto y efecto de zoom al pasar el ratón.</p>
+                </header>
+
+                <!-- Galería maquetada con Flexbox (ver css/styles.css, sección 14) -->
+                <div class="galeria">
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/portfolio-inicio.png"
+                                data-titulo="Portfolio — Página de inicio"
+                                aria-label="Ampliar la captura de la página de inicio del portfolio">
+                            <img src="imagenes/galeria/portfolio-inicio.png"
+                                 alt="Página de inicio del portfolio con el título de bienvenida y los proyectos destacados"
+                                 width="1250" height="875" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>Portfolio — Página de inicio</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/on-the-go-principal.png"
+                                data-titulo="On The Go — Panel principal"
+                                aria-label="Ampliar la captura del panel principal de On The Go">
+                            <img src="imagenes/galeria/on-the-go-principal.png"
+                                 alt="Panel principal de On The Go con las asignaturas y el progreso de estudio"
+                                 width="1777" height="1312" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>On The Go — Panel principal</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/on-the-go-explorador.png"
+                                data-titulo="On The Go — Explorador de preguntas"
+                                aria-label="Ampliar la captura del explorador de preguntas de On The Go">
+                            <img src="imagenes/galeria/on-the-go-explorador.png"
+                                 alt="Explorador de preguntas de On The Go con la lista de tarjetas y los filtros"
+                                 width="1771" height="1316" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>On The Go — Explorador de preguntas</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/on-the-go-estudiar-general.png"
+                                data-titulo="On The Go — Modo estudiar"
+                                aria-label="Ampliar la captura del modo estudiar de On The Go">
+                            <img src="imagenes/galeria/on-the-go-estudiar-general.png"
+                                 alt="Pantalla de estudio de On The Go con una pregunta y sus opciones de respuesta"
+                                 width="1777" height="1318" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>On The Go — Modo estudiar</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/on-the-go-sesion-estudio.png"
+                                data-titulo="On The Go — Sesión de estudio"
+                                aria-label="Ampliar la captura de una sesión de estudio de On The Go">
+                            <img src="imagenes/galeria/on-the-go-sesion-estudio.png"
+                                 alt="Sesión de estudio de On The Go con el temporizador y el resumen de resultados"
+                                 width="1777" height="1312" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>On The Go — Sesión de estudio</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/bot-moodle-canal-entregas.png"
+                                data-titulo="Bot Moodle — Canal de entregas"
+                                aria-label="Ampliar la captura del canal de entregas con los avisos del Bot Moodle">
+                            <img src="imagenes/galeria/bot-moodle-canal-entregas.png"
+                                 alt="Canal de entregas de Discord con dos avisos automáticos del Bot Moodle"
+                                 width="983" height="845" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>Bot Moodle — Canal de entregas</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/bot-moodle-avisos-discord.png"
+                                data-titulo="Bot Moodle — Avisos de entregas"
+                                aria-label="Ampliar la captura de los avisos de entregas del Bot Moodle">
+                            <img src="imagenes/galeria/bot-moodle-avisos-discord.png"
+                                 alt="Tres avisos del Bot Moodle en Discord con la asignatura, la fecha límite y los enlaces a Moodle"
+                                 width="751" height="1025" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>Bot Moodle — Avisos de entregas</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/bot-moodle-github-actions.png"
+                                data-titulo="Bot Moodle — Ejecución en GitHub Actions"
+                                aria-label="Ampliar la captura de la ejecución correcta del workflow en GitHub Actions">
+                            <img src="imagenes/galeria/bot-moodle-github-actions.png"
+                                 alt="Ejecución número 138 del workflow Bot Moodle Discord finalizada con éxito en GitHub Actions"
+                                 width="2557" height="1231" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>Bot Moodle — GitHub Actions</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/bot-moodle-workflow.png"
+                                data-titulo="Bot Moodle — Workflow de automatización"
+                                aria-label="Ampliar la captura del archivo de workflow en Visual Studio Code">
+                            <img src="imagenes/galeria/bot-moodle-workflow.png"
+                                 alt="Archivo bot-moodle.yml abierto en Visual Studio Code con los pasos del workflow"
+                                 width="1086" height="743" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>Bot Moodle — Workflow</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta-galeria">
+                        <button class="boton-galeria" type="button"
+                                data-imagen="imagenes/galeria/bot-moodle-codigo-python.png"
+                                data-titulo="Bot Moodle — Código Python"
+                                aria-label="Ampliar la captura del código Python del bot en Visual Studio Code">
+                            <img src="imagenes/galeria/bot-moodle-codigo-python.png"
+                                 alt="Código fuente bot.py abierto en Visual Studio Code con el diccionario de asignaturas"
+                                 width="2497" height="1333" loading="lazy">
+                            <span class="velo-galeria" aria-hidden="true"><span>Ampliar captura</span><span class="icono-zoom">+</span></span>
+                        </button>
+                        <figcaption>Bot Moodle — Código Python</figcaption>
+                    </figure>
+                </div>
+            </section>
         </main>
 
-
-        <!-- FOOTER -->
         <footer class="pie">
-
             <div class="identidad-pie">
-
-                <img
-                    src="imagenes/avatar/logo_3.png"
-                    alt="Logo ANV"
-                    class="logo"
-                >
-
-                <p class="nombre-pie">
-                    <strong>ANV</strong>
-                    <span>|</span>
-                    Alex Navarro
-                </p>
-
+                <img class="logo" src="imagenes/avatar/logo_3.png" alt="">
+                <p class="nombre-pie"><strong>ANV</strong><span>|</span>Alex Navarro</p>
             </div>
-
-            <p class="credito">
-                Made by Alex Navarro · 2026
-            </p>
-
+            <p class="credito">Made by Alex Navarro · 2026 · <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </footer>
-
     </div>
 
+    <!-- Visor ampliado de la galería (se controla desde js/gallery.js) -->
+    <dialog class="visor" id="visor-galeria" aria-labelledby="visor-titulo">
+        <div class="visor-marco">
+            <button class="visor-cerrar" type="button" data-accion="cerrar" aria-label="Cerrar el visor">×</button>
+            <img id="visor-imagen" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+            <div class="visor-pie">
+                <p id="visor-titulo"></p>
+                <div class="visor-controles">
+                    <button type="button" data-accion="anterior" aria-label="Imagen anterior">←</button>
+                    <button type="button" data-accion="siguiente" aria-label="Imagen siguiente">→</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
 </body>
 </html>
