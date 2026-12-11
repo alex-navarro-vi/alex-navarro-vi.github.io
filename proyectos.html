@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,6 +34,14 @@
                 <a class="contenido-menu" href="galeria.html">GALERÍA</a>
                 <a class="contenido-menu" href="sobre-mi.html">JUGADOR</a>
                 <a class="contenido-menu" href="contacto.html">CONTACTO</a>
+                <label class="selector-idioma" for="language-selector">
+                    <span class="sr-only">Idioma / Language</span>
+                    <select id="language-selector" aria-label="Selecciona l’idioma">
+                        <option value="ca">CA</option>
+                        <option value="es">ES</option>
+                        <option value="en">EN</option>
+                    </select>
+                </label>
             </nav>
         </header>
 
@@ -106,7 +114,7 @@
                     <article class="tarjeta-proyecto" id="portfolio" data-categoria="web">
                         <a class="miniatura-proyecto" href="index.html" aria-label="Ver la página de inicio del portfolio">
                             <img src="imagenes/galeria/portfolio-inicio.png"
-                                 alt="Página de inicio de este portfolio con el diseño GAME//PORTAL"
+                                 alt="Página de inicio de este portfolio"
                                  width="1250" height="875" loading="lazy">
                         </a>
                         <div class="contenido-proyecto">
@@ -211,5 +219,6 @@
             <p class="credito">Made by Alex Navarro · 2026 · <a href="https://github.com/alex-navarro-vi" target="_blank" rel="noopener noreferrer">GitHub</a></p>
         </footer>
     </div>
+    <script src="js/i18n.js" defer></script>
 </body>
 </html>
