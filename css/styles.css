@@ -1,5 +1,5 @@
 /* =========================================================
-   GAME//PORTAL — HOJA DE ESTILOS GLOBAL
+   PORTFOLI — FULL D'ESTILS GLOBAL
    Plantilla compartida por todas las páginas
 ========================================================= */
 
@@ -1659,3 +1659,10 @@ textarea:focus-visible {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* 24. SELECTOR D'IDIOMA */
+.selector-idioma{display:inline-flex;align-items:center;margin-left:.35rem}
+.selector-idioma select{appearance:none;min-width:3.8rem;padding:.55rem 1.65rem .55rem .7rem;border:1px solid var(--color-borde);border-radius:.55rem;color:var(--color-texto-principal);background-color:var(--color-superficie);font:inherit;font-size:.72rem;font-weight:700;letter-spacing:.06em;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23D4B06A' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .55rem center;background-size:.65rem}
+.selector-idioma select:hover,.selector-idioma select:focus-visible{border-color:var(--color-acento);outline:2px solid transparent;box-shadow:0 0 0 2px color-mix(in srgb,var(--color-acento) 25%,transparent)}
+.selector-idioma select option{color:var(--color-texto-principal);background:var(--color-superficie)}
+@media(max-width:48rem){.selector-idioma{margin:.25rem 0}.selector-idioma select{min-height:2.5rem}}
