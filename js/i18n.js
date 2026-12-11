@@ -45,12 +45,21 @@
     if (selector) selector.value = lang;
     try { localStorage.setItem("portfolio-language", lang); } catch (_) {}
   }
-  document.addEventListener("DOMContentLoaded", () => {
+  function init() {
     const selector = document.getElementById("language-selector");
     let saved = null;
     try { saved = localStorage.getItem("portfolio-language"); } catch (_) {}
     const initial = languages.includes(saved) ? saved : "ca";
     if (selector) selector.addEventListener("change", () => applyLanguage(selector.value));
     applyLanguage(initial);
-  });
+  }
+
+  // El script es "defer": si el DOM ya está listo, inicializar ya.
+  // Si no, esperar a DOMContentLoaded. Comprobar readyState evita perder el
+  // evento porque el await anterior (descompresión) ya lo haya consumido.
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init, { once: true });
+  } else {
+    init();
+  }
 })().catch(error => console.error("Error loading portfolio translations:", error));
