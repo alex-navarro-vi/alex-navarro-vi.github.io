@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -35,6 +35,14 @@
                 <a class="contenido-menu is-active" href="galeria.html" aria-current="page">GALERÍA</a>
                 <a class="contenido-menu" href="sobre-mi.html">JUGADOR</a>
                 <a class="contenido-menu" href="contacto.html">CONTACTO</a>
+                <label class="selector-idioma" for="language-selector">
+                    <span class="sr-only">Idioma / Language</span>
+                    <select id="language-selector" aria-label="Selecciona l’idioma">
+                        <option value="ca">CA</option>
+                        <option value="es">ES</option>
+                        <option value="en">EN</option>
+                    </select>
+                </label>
             </nav>
         </header>
 
@@ -210,5 +218,6 @@
             </div>
         </div>
     </dialog>
+    <script src="js/i18n.js" defer></script>
 </body>
 </html>
