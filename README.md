@@ -1,48 +1,42 @@
-# GAME//PORTAL — Portfolio personal de Alex Navarro
+# Portfolio — Alex Navarro
 
-Sitio web estático de cinco páginas que reúne mi perfil, mis proyectos de desarrollo y automatización, una galería de capturas reales y un formulario de contacto.
+Portfoli personal de cinc pàgines per presentar el meu perfil, els projectes de desenvolupament i automatització, una galeria de captures i les dades de contacte.
 
-## Descripción
+## Idiomes
 
-El portfolio está construido con HTML5, CSS3 y JavaScript sin frameworks ni dependencias externas. Usa una única hoja de estilos compartida (`css/styles.css`), una estructura semántica (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`), maquetación con Flexbox, una galería con visor ampliado, una tabla de proyectos con estilos propios y un formulario con validación HTML5.
+El lloc s'obre per defecte en **català** i incorpora un selector per canviar entre **català (CA)**, **castellà (ES)** i **anglès (EN)**. La preferència escollida es desa al navegador.
 
-### Páginas
+## Descripció
 
-| Página | Contenido |
+El portfolio està construït amb HTML5, CSS3 i JavaScript sense frameworks ni dependències externes. Utilitza un únic full d'estils compartit (`css/styles.css`), estructura semàntica, maquetació amb Flexbox, una galeria amb visor ampliat, una taula de projectes i un formulari amb validació HTML5.
+
+## Pàgines
+
+| Pàgina | Contingut |
 | --- | --- |
-| `index.html` | Presentación, estadísticas y proyectos destacados. |
-| `proyectos.html` | Tarjetas de proyectos con filtros y tabla resumen. |
-| `galeria.html` | Galería de capturas con efecto de zoom y visor modal. |
-| `sobre-mi.html` | Perfil, formación, habilidades, idiomas y objetivos. |
-| `contacto.html` | Datos de contacto y formulario validado. |
+| `index.html` | Presentació, estadístiques i projectes destacats. |
+| `proyectos.html` | Targetes de projectes amb filtres i taula resum. |
+| `galeria.html` | Galeria de captures amb visor modal. |
+| `sobre-mi.html` | Perfil, formació, habilitats, idiomes i objectius. |
+| `contacto.html` | Dades de contacte i formulari validat. |
 
-## Enlace al sitio publicado
+## Lloc publicat
 
 **https://alex-navarro-vi.github.io/**
 
-Repositorio: **https://github.com/alex-navarro-vi/alex-navarro-vi.github.io**
+Repositori: **https://github.com/alex-navarro-vi/alex-navarro-vi.github.io**
 
-## Instrucciones de acceso
+## Accés local
 
-No requiere instalación ni servidor: al ser un sitio estático, basta con abrir `index.html` en un navegador moderno.
-
-Para servirlo en local con un servidor HTTP sencillo:
+No cal instal·lar cap dependència. Es pot obrir `index.html` directament en un navegador o iniciar un servidor local:
 
 ```bash
-# Opción 1: Python
 python -m http.server 8000
-
-# Opción 2: Node.js
-npx serve .
 ```
 
-Después, abre `http://localhost:8000` en el navegador.
+Després, obre `http://localhost:8000`.
 
-También puedes visitar directamente la versión publicada en GitHub Pages:
-
-**https://alex-navarro-vi.github.io/**
-
-## Estructura del proyecto
+## Estructura
 
 ```text
 PORTFOLIO/
@@ -54,36 +48,31 @@ PORTFOLIO/
 ├── css/
 │   └── styles.css
 ├── js/
-│   ├── main.js       (menú móvil y filtros de proyectos)
-│   ├── gallery.js    (visor ampliado de la galería)
-│   └── form.js       (validación y confirmación del formulario)
+│   ├── main.js
+│   ├── gallery.js
+│   ├── form.js
+│   └── i18n.js
 ├── imagenes/
-│   ├── avatar/
-│   ├── fondos/
-│   └── galeria/      (capturas de On The Go y del Bot Moodle)
 ├── docs/
-│   └── CV_Alex_Navarro_Vinals.pdf
-├── informe/
-│   └── informe.pdf
 └── README.md
 ```
 
-## Tecnologías
+## Tecnologies
 
-- HTML5 semántico y accesible (textos alternativos, `aria-*`, enlace de salto, foco visible).
-- CSS3: variables, Flexbox, Grid, `clamp()`, transiciones, `:focus`, `:user-invalid` y media queries para móvil (480 px), tableta (768 px) y escritorio.
-- JavaScript: menú responsive, filtros de proyectos, visor de galería con `<dialog>` y validación del formulario.
-- Publicación en GitHub Pages.
+- HTML5 semàntic i accessible.
+- CSS3: variables, Flexbox, Grid, transicions i media queries.
+- JavaScript: menú responsive, filtres, visor de galeria, validació del formulari i internacionalització CA/ES/EN.
+- GitHub Pages.
 
-## Formulario de contacto
+## Formulari
 
-El formulario valida los datos en el navegador con atributos HTML5 (`required`, `type="email"`, `minlength`, `maxlength`, `pattern`) y JavaScript. El envío real no está conectado a ningún servidor: para contactar, usa el correo `alnavi2904@gmail.com`.
+El formulari valida les dades al navegador amb atributs HTML5 i JavaScript. **L'enviament real no està connectat a cap servidor**; per contactar, utilitza `alnavi2904@gmail.com`.
 
 ## Autor
 
-**Alex Navarro Viñals** — Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM).
+**Alex Navarro Viñals** — Estudiant de Desenvolupament d'Aplicacions Multiplataforma (DAM).
 
 - GitHub: https://github.com/alex-navarro-vi
-- Correo: alnavi2904@gmail.com
+- Correu: alnavi2904@gmail.com
 
-Proyecto realizado para el módulo M0373 (RA2) — curso 2026.
+Projecte del mòdul M0373 (RA2) — 2026.
